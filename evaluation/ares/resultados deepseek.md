@@ -36,7 +36,7 @@
 | Calidad general | Buena y más consistente que en la corrida anterior, con métricas cercanas al ground truth. |
 | Mejor señal | `Answer_Relevance_Label`, por coincidencia exacta con el ground truth y accuracy perfecta del juez. |
 | Riesgo principal | El formato de etiquetas sigue siendo el punto débil operativo. |
-| Siguiente ajuste sugerido | Corregir la codificación de etiquetas antes de ejecutar una nueva evaluación. |
+| Advertencias de ejecución | ARES posee un parser asi que las advertencias no generean problemas en la ejecución |
 
 
 # Salida
