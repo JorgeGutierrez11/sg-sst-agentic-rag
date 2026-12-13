@@ -53,3 +53,9 @@
 | [ ] | joren2025 | ICLR 2025; que proponga evaluar la suficiencia del contexto. | [L] |
 | [ ] | [10] Jagerman | Si hay versión publicada del preprint (arXiv:2305.03653). | Ya está en la ponencia |
 | [ ] | [11] Nogueira | Nada nuevo; es la referencia clásica del reordenamiento con BERT. | Ya está en la ponencia |
+
+## Bloque D — añadido 2026-12-13
+
+| ✔ | Clave | Qué verificar | Estado |
+|---|---|---|---|
+| [ ] | barnett2024 | CAIN 2024, págs. 194–199, doi 10.1145/3644815.3644945. Que describa como fallos de RAG el contenido ausente y el documento correcto fuera de los primeros resultados. Sustituye a magesh2025 en el bloque D. | [P] |
