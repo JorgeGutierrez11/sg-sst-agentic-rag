@@ -108,6 +108,10 @@ Registro vivo de decisiones, hechos verificados y pendientes. Las entradas más 
 - El componente de consulta es un flujo lineal en LangGraph con una sola bifurcación (comprueba si quedan documentos).
 - El diagnóstico es un motor de reglas; el LLM solo interpreta respuestas abiertas como sí/no y redacta las brechas. No usa RAG.
 
+## Regla fija de redacción
+
+`secciones/00-guia-redaccion.md`: todo borrador se revisa contra su lista de control (§8) antes de pasar al Word.
+
 ## Decisiones del paso 0 (cerradas el 2026-12-13)
 
 Detalle en `secciones/00-preparacion.md` §6.
@@ -141,3 +145,4 @@ Detalle en `secciones/00-preparacion.md` §6.
 - **2026-12-13:** el punto 2 (datos y resultados ARES) queda abierto para más adelante; no se da por válido. Se continúa con el punto 3.
 - **2026-12-13:** paso 0 cerrado (D-02 a D-05). Siguiente: bloque A (fundamentos).
 - **2026-12-13:** D-01 cerrada: «módulo de diagnóstico». Se redactó el brief de justificación con evidencia del código y 4 referencias externas verificadas.
+- **2026-12-13:** analizada a fondo la ponencia de referencia (LOD); se fijó la guía de redacción (estructura, frases, citas, antirredundancia, antivoz de IA, glosario).
