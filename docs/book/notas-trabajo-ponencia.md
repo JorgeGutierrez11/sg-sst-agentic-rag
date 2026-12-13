@@ -60,7 +60,7 @@ Registro vivo de decisiones, hechos verificados y pendientes. Las entradas más 
    - ¿cómo aporta al objetivo?
    - ¿resiste las preguntas del evaluador (§7 de la auditoría)?
 4. **Paso al `.docx`:**
-   - en `entregas/NormIA-ponencia-jorge-vN.docx`, con control de cambios;
+   - directamente sobre `NormIA consulta normativa y diagnóstico del SG SST para MiPymes colombianas.docx` (decisión de Jorge, 2026-12-13: el original está en OneDrive y git conserva cada versión), con control de cambios a nombre de «Jorge Gutiérrez»;
    - en estilos de la plantilla y citas IEEE;
    - las secciones de Nelson solo con comentarios.
 5. **Verificación:**
@@ -211,3 +211,4 @@ Detalle en `secciones/00-preparacion.md` §6.
 - **2026-12-13:** bloque D validado por Jorge; Figura 3 dibujada (`figuras/fig3-modulo-diagnostico.svg`).
 - **2026-12-13:** bloque E: brief y borrador v1 en `secciones/E-integracion-despliegue.md`. Sin figura nueva. Corrige la comunicación navegador → frontend → API.
 - **2026-12-13:** Figura 4 de despliegue (`figuras/fig4-despliegue.svg`) a petición de Jorge. Corrige en el libro, Figura 11, «tipos y lint» (solo en el frontend). El despliegue continuo está pendiente de implementar (según Jorge, pronto). Mientras no exista, la ponencia no dice cómo se actualiza el servidor. **Recordatorio:** al implementarlo, añadir «automático» al bloque E y a la Figura 4.
+- **2026-12-13:** paso 4 del bloque A completado. Se insertó la sección «Fundamentos y trabajos relacionados» (4 párrafos) y las referencias [15]–[21], y se añadió un comentario de reunión en el párrafo 2 de la Introducción. Numeración en `secciones/referencias-numeracion.md`. El documento validado tiene 10 páginas.
