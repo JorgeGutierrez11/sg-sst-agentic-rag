@@ -189,3 +189,18 @@ Detalle en `secciones/00-preparacion.md` §6.
    - qué son los intervalos de confianza.
 
    Los fundamentos tampoco introducen ARES. **Propuesta:** añadir a esa sección de 2 a 3 frases sobre ARES, de autoría de Nelson y redactadas como comentario. Jorge añade en los fundamentos una sola frase con la cita de ARES (Saad-Falcon et al., 2024).
+
+- **2026-12-13: CORRECCIÓN.** Se retira la conclusión anterior sobre el corpus, que se basaba en `b57c354`. El análisis de los TSV de la rama ARES muestra lo siguiente:
+  - **Conjuntos usados:** B1 (80 preguntas independientes) en comprensión, recuperación y validación; B2 (80 preguntas en 8 hilos; 79 únicas) en memoria; ambos en la Actividad 3.
+  - **Conjunto A:** `conjunto_a_gold.tsv`, 200 filas sobre 40 preguntas, más `fewshot_subset.tsv` con 7 ejemplos.
+  - **Conjunto B original:** `conjunto_b_optim.json` (2026-07-04, 80 preguntas) solo comparte 4 preguntas con B1 y B2 y no se usó en ninguna corrida subida.
+  - **Corpus:** todas las corridas subidas recuperan de solo 8 normas.
+  - **Cifras:** `b57c354` ajustó a mano las cifras del libro (detalle en el brief C, §2 punto 4).
+
+### Comentario para la reunión: procedencia de las cifras de ARES (2026-12-13)
+
+6. **Preguntas para Nelson:**
+   a. ¿Existen corridas con el corpus completo? Si existen, ¿pueden subirse sus TSV y salidas de ARES?
+   b. En `b57c354`, ¿por qué se recortó a 1,0 la AF mayor que 1? ¿De dónde salen el 0,8220 de Self-Refine y los nuevos valores de R1?
+   c. ¿Qué es `conjunto_b_optim.json` y por qué B1 y B2 no lo usan?
+   d. Una AF mayor que 1 sugiere un problema de etiquetas en la calibración. ¿Se puede volver a ejecutar ARES con las etiquetas `[[Yes]]/[[No]]`?
