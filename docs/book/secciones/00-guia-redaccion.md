@@ -176,6 +176,32 @@ La regla de la §5 se aplica también a lo que se imite de la referencia.
 - ⑤ **Validación de la evidencia:** juicio de relevancia y bifurcación entre generar la respuesta o devolver un aviso de insuficiencia (`retrieval_relevance_grading`, `evidence_route`).
 - ⑥ **Respuesta y memoria:** generación de la respuesta citada y actualización de la memoria (`generate_answer` / `fallback_answer`, `save_conversation_turn`, `store_long_term_memory`).
 
+### Fusión de nodos (observación del director, 2026-12-13)
+
+Las figuras actuales son demasiado grandes. La Fig. 1 tiene unas 18 cajas y la Fig. 2 unas 13. Los nodos muy relacionados se fusionan en uno solo según tres criterios, y se fusionan solo si se cumplen todos:
+1. Ocurren siempre juntos y en secuencia, sin una bifurcación entre ellos.
+2. Sirven al mismo propósito, de modo que se pueden nombrar con un solo verbo o sustantivo.
+3. El texto los explica en un mismo párrafo.
+
+**Límites:**
+- **No se fusiona a través de una decisión.** La bifurcación «¿hay evidencia suficiente?» queda visible siempre: es la decisión del LLM que justifica llamar «agente» a la consulta.
+- **Los pasos internos sin significado para el lector desaparecen:** normalización, registro de trazas, formateo.
+- **El nombre de la técnica queda dentro de la caja fusionada**, como subtítulo (por ejemplo «Recuperación: híbrida + RRF + reordenamiento»). Así el bloque C conserva su anclaje en la figura.
+
+**Resultado esperado:**
+- **Figura 2:** de ~18 cajas a 6 etapas más la bifurcación.
+- **Figura 3 (diagnóstico):** de ~13 cajas a 5 pasos:
+  - ① perfil y alcance;
+  - ② selección de requisitos aplicables;
+  - ③ cuestionario e interpretación, con el LLM en línea discontinua;
+  - ④ estado y puntaje según los arts. 27–28;
+  - ⑤ informe con las brechas, donde el LLM, en línea discontinua, solo redacta.
+
+**Errores de las figuras actuales que se corrigen al rediseñarlas:**
+- La Fig. 1 dice «ALA-MBERT»; lo correcto es ALIA-MrBERT.
+- La Fig. 1 muestra «Normalización de documentos» como un paso visible.
+- A la Fig. 2 le falta el LLM en la redacción de las brechas.
+
 ### Reglas visuales comunes a todas las figuras
 - **El mismo vocabulario visual:**
   - un color por tipo de elemento (componente propio, almacenamiento, servicio externo LLM, usuario);
