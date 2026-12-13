@@ -236,3 +236,11 @@ Cada punto está como comentario «[Reunión – Nelson]» en el Word, anclado a
   - Se corrigió, como cambio controlado, el enlace de [7] (`https://arxiv.org/abs/2506.05176`).
   - **C-resultados NO se aplicó:** la sección «Comparación de técnicas del agente de consulta» y su Tabla 2 dependen de las cifras de ARES (punto 7). Queda un comentario con la propuesta.
   - El documento tiene 12 páginas; persiste la leyenda antigua «Figura 2» del diagnóstico hasta aplicar el bloque D.
+- **2026-12-13 — Reglas de edición del Word (Jorge):**
+  - **Borrado definitivo:** el texto antiguo que se sustituye en las secciones de Jorge (C, D, E) se borra del todo, sin dejarlo tachado. El texto nuevo sí va como inserción controlada. En las secciones de Nelson y en la lista de referencias, los cambios siguen controlados (p. ej., el enlace de [7]).
+  - **No guardar desde LibreOffice:** reescribe el archivo completo. Los cambios de Jorge se hacen en Word, o se me indican y los aplico yo.
+- **2026-12-13:** cambios de Jorge reaplicados.
+  - El desarrollo de CRAG quedó con el formato del glosario: «generación correctiva aumentada por recuperación (*Corrective Retrieval Augmented Generation*, CRAG)».
+  - La negrita en «depende del juicio del modelo» no se mantuvo, porque la guía (§5) prohíbe la negrita dentro de la prosa.
+  - «Res. 0312» se unificó en los bloques A, B y D.
+- **2026-12-13:** paso 4 del bloque D completado. La sección pasa a llamarse «Módulo de diagnóstico de cumplimiento»; se insertaron 7 párrafos, la Figura 3 y la referencia [32]. Las figuras quedan numeradas 1–3 sin duplicados. El documento tiene 12 páginas.

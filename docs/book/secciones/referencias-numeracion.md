@@ -26,3 +26,4 @@ Las referencias 1–14 son las de la ponencia original. Las nuevas se numeran a 
 | 31 | joren2025 | C |
 
 Formato: las referencias originales usan «n.º» para el número de la revista; las nuevas siguen esa convención.
+| 32 | barnett2024 | D |
