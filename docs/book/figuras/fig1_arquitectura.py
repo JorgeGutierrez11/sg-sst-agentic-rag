@@ -98,13 +98,13 @@ for letter, label, sub, y, h, bfill, bstroke, mcol in LAYERS:
 # D: application
 box(190, 30, 220, 85, "neutral", "user", ["Usuario"], ["MiPyme de riesgo I"])
 box(450, 30, 230, 85, "own", "monitor", ["Interfaz web"])
-api_x, _, api_b = box(715, 30, 270, 85, "own", "code", ["API REST única"], ["consulta y diagnóstico"])
+api_x, _, api_b = box(715, 30, 270, 85, "own", "code", ["API REST única"], ["JSON · consulta y diagnóstico"])
 line("M410,72 L450,72", start=True)
 line("M680,72 L715,72", start=True)
 
 # C: services
 ag_x, ag_t, ag_b = box(190, 190, 280, 100, "own", "bot", ["Agente de consulta", "normativa"], ["pregunta → respuesta citada"])
-box(500, 202, 170, 76, "ext", "chip", ["LLM"], ["servicio externo"])
+box(500, 202, 170, 76, "ext", "chip", ["LLM"], ["servicio externo", "vía API"])
 md_x, md_t, md_b = box(700, 190, 300, 100, "own", "clipboard", ["Módulo de diagnóstico"], ["cuestionario → estado de", "requisitos y puntaje"])
 box(1030, 205, 145, 70, "out", "pdf", ["Informe", "PDF"])
 line(f"M{api_x},{api_b} L{api_x},168", end=False)
@@ -120,11 +120,11 @@ out.append('<text x="585" y="322" font-size="12.5" font-style="italic" fill="#4A
 # B: persistence
 bw, gap, bx = 186, 15.5, 190
 specs = [
-    ("database", ["Índice", "vectorial"], ["fragmentos hijo", "y tablas"]),
-    ("search", ["Índice léxico"], ["BM25"]),
-    ("layers", ["Fragmentos", "padre"], []),
-    ("checklist", ["Catálogos de", "requisitos"], []),
-    ("table", ["Tabla de", "valores"], ["art. 27, Res. 0312"]),
+    ("database", ["Índice", "vectorial"], ["ChromaDB · SQLite"]),
+    ("search", ["Índice léxico"], ["BM25 · NPY + JSON"]),
+    ("layers", ["Fragmentos", "padre"], ["JSONL"]),
+    ("checklist", ["Catálogos de", "requisitos"], ["JSON"]),
+    ("table", ["Tabla de", "valores"], ["JSON · art. 27"]),
 ]
 centers = []
 for i, (icon, titles, subs) in enumerate(specs):
@@ -141,10 +141,10 @@ for c in centers[3:]:
 
 # A: preparation
 box(190, 570, 130, 95, "neutral", "file", ["Normas"], ["DOCX"])
-box(338, 570, 170, 95, "own", "refresh", ["Conversión", "y limpieza"])
-box(526, 570, 180, 95, "own", "grid", ["Fragmentos", "padre / hijo"], ["y tablas"])
-ix, _, _ = box(724, 570, 128, 95, "own", "database", ["Índices"])
-rx, _, _ = box(880, 570, 300, 95, "neutral", "scale", ["Requisitos y reglas"], ["elaborados a partir de la", "Resolución 0312 de 2019"])
+box(338, 570, 170, 95, "own", "refresh", ["Conversión", "y limpieza"], ["→ Markdown"])
+box(526, 570, 180, 95, "own", "grid", ["Fragmentos", "padre / hijo"], ["y tablas → JSONL"])
+ix, _, _ = box(724, 570, 150, 95, "own", "database", ["Índices"], ["ChromaDB", "y BM25"])
+rx, _, _ = box(900, 570, 280, 95, "neutral", "scale", ["Requisitos y reglas"], ["JSON, elaborados a partir de", "la Resolución 0312 de 2019"])
 line("M320,617 L338,617")
 line("M508,617 L526,617")
 line("M706,617 L724,617")

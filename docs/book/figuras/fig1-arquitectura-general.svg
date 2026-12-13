@@ -35,7 +35,7 @@
 <rect x="715" y="30" width="270" height="85" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
 <g transform="translate(727,56.5) scale(1.3333)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></g>
 <text x="769" y="68.5" font-size="15.5" font-weight="bold" fill="#1A202C">API REST única</text>
-<text x="769" y="87.5" font-size="12.5" fill="#2D3748">consulta y diagnóstico</text>
+<text x="769" y="87.5" font-size="12.5" fill="#2D3748">JSON · consulta y diagnóstico</text>
 <path d="M410,72 L450,72" fill="none" stroke="#4A5568" stroke-width="1.7" marker-start="url(#ah)" marker-end="url(#ah)"/>
 <path d="M680,72 L715,72" fill="none" stroke="#4A5568" stroke-width="1.7" marker-start="url(#ah)" marker-end="url(#ah)"/>
 <rect x="192" y="193" width="280" height="100" rx="9" fill="#000" opacity="0.07"/>
@@ -47,8 +47,9 @@
 <rect x="502" y="205" width="170" height="76" rx="9" fill="#000" opacity="0.07"/>
 <rect x="500" y="202" width="170" height="76" rx="9" fill="#F1E8FB" stroke="#6B46C1" stroke-width="1.7" stroke-dasharray="7 4"/>
 <g transform="translate(512,224.0) scale(1.3333)" fill="none" stroke="#6B46C1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></g>
-<text x="554" y="236.0" font-size="15.5" font-weight="bold" fill="#1A202C">LLM</text>
-<text x="554" y="255.0" font-size="12.5" fill="#2D3748">servicio externo</text>
+<text x="554" y="227.5" font-size="15.5" font-weight="bold" fill="#1A202C">LLM</text>
+<text x="554" y="246.5" font-size="12.5" fill="#2D3748">servicio externo</text>
+<text x="554" y="263.5" font-size="12.5" fill="#2D3748">vía API</text>
 <rect x="702" y="193" width="300" height="100" rx="9" fill="#000" opacity="0.07"/>
 <rect x="700" y="190" width="300" height="100" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
 <g transform="translate(712,224.0) scale(1.3333)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="18" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M9 14l2 2 4-4"/></g>
@@ -71,31 +72,32 @@
 <rect x="192.0" y="401" width="186" height="95" rx="9" fill="#000" opacity="0.07"/>
 <rect x="190.0" y="398" width="186" height="95" rx="9" fill="#FFF1D6" stroke="#B7791F" stroke-width="1.7"/>
 <g transform="translate(202.0,429.5) scale(1.3333)" fill="none" stroke="#B7791F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g>
-<text x="244.0" y="423.5" font-size="15.5" font-weight="bold" fill="#1A202C">Índice</text>
-<text x="244.0" y="442.5" font-size="15.5" font-weight="bold" fill="#1A202C">vectorial</text>
-<text x="244.0" y="461.5" font-size="12.5" fill="#2D3748">fragmentos hijo</text>
-<text x="244.0" y="478.5" font-size="12.5" fill="#2D3748">y tablas</text>
+<text x="244.0" y="432.0" font-size="15.5" font-weight="bold" fill="#1A202C">Índice</text>
+<text x="244.0" y="451.0" font-size="15.5" font-weight="bold" fill="#1A202C">vectorial</text>
+<text x="244.0" y="470.0" font-size="12.5" fill="#2D3748">ChromaDB · SQLite</text>
 <rect x="393.5" y="401" width="186" height="95" rx="9" fill="#000" opacity="0.07"/>
 <rect x="391.5" y="398" width="186" height="95" rx="9" fill="#FFF1D6" stroke="#B7791F" stroke-width="1.7"/>
 <g transform="translate(403.5,429.5) scale(1.3333)" fill="none" stroke="#B7791F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></g>
 <text x="445.5" y="441.5" font-size="15.5" font-weight="bold" fill="#1A202C">Índice léxico</text>
-<text x="445.5" y="460.5" font-size="12.5" fill="#2D3748">BM25</text>
+<text x="445.5" y="460.5" font-size="12.5" fill="#2D3748">BM25 · NPY + JSON</text>
 <rect x="595.0" y="401" width="186" height="95" rx="9" fill="#000" opacity="0.07"/>
 <rect x="593.0" y="398" width="186" height="95" rx="9" fill="#FFF1D6" stroke="#B7791F" stroke-width="1.7"/>
 <g transform="translate(605.0,429.5) scale(1.3333)" fill="none" stroke="#B7791F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5M2 17l10 5 10-5"/></g>
-<text x="647.0" y="440.5" font-size="15.5" font-weight="bold" fill="#1A202C">Fragmentos</text>
-<text x="647.0" y="459.5" font-size="15.5" font-weight="bold" fill="#1A202C">padre</text>
+<text x="647.0" y="432.0" font-size="15.5" font-weight="bold" fill="#1A202C">Fragmentos</text>
+<text x="647.0" y="451.0" font-size="15.5" font-weight="bold" fill="#1A202C">padre</text>
+<text x="647.0" y="470.0" font-size="12.5" fill="#2D3748">JSONL</text>
 <rect x="796.5" y="401" width="186" height="95" rx="9" fill="#000" opacity="0.07"/>
 <rect x="794.5" y="398" width="186" height="95" rx="9" fill="#FFF1D6" stroke="#B7791F" stroke-width="1.7"/>
 <g transform="translate(806.5,429.5) scale(1.3333)" fill="none" stroke="#B7791F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17M11 6h10M11 12h10M11 18h10"/></g>
-<text x="848.5" y="440.5" font-size="15.5" font-weight="bold" fill="#1A202C">Catálogos de</text>
-<text x="848.5" y="459.5" font-size="15.5" font-weight="bold" fill="#1A202C">requisitos</text>
+<text x="848.5" y="432.0" font-size="15.5" font-weight="bold" fill="#1A202C">Catálogos de</text>
+<text x="848.5" y="451.0" font-size="15.5" font-weight="bold" fill="#1A202C">requisitos</text>
+<text x="848.5" y="470.0" font-size="12.5" fill="#2D3748">JSON</text>
 <rect x="998.0" y="401" width="186" height="95" rx="9" fill="#000" opacity="0.07"/>
 <rect x="996.0" y="398" width="186" height="95" rx="9" fill="#FFF1D6" stroke="#B7791F" stroke-width="1.7"/>
 <g transform="translate(1008.0,429.5) scale(1.3333)" fill="none" stroke="#B7791F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M10 3v18"/></g>
 <text x="1050.0" y="432.0" font-size="15.5" font-weight="bold" fill="#1A202C">Tabla de</text>
 <text x="1050.0" y="451.0" font-size="15.5" font-weight="bold" fill="#1A202C">valores</text>
-<text x="1050.0" y="470.0" font-size="12.5" fill="#2D3748">art. 27, Res. 0312</text>
+<text x="1050.0" y="470.0" font-size="12.5" fill="#2D3748">JSON · art. 27</text>
 <path d="M330.0,290 L330.0,355" fill="none" stroke="#4A5568" stroke-width="1.7"/>
 <path d="M283.0,355 L686.0,355" fill="none" stroke="#4A5568" stroke-width="1.7"/>
 <path d="M283.0,355 L283.0,398" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
@@ -113,33 +115,36 @@
 <rect x="340" y="573" width="170" height="95" rx="9" fill="#000" opacity="0.07"/>
 <rect x="338" y="570" width="170" height="95" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
 <g transform="translate(350,601.5) scale(1.3333)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3"/><path d="M18 2.5v4.5h-4.5M6 21.5V17h4.5"/></g>
-<text x="392" y="612.5" font-size="15.5" font-weight="bold" fill="#1A202C">Conversión</text>
-<text x="392" y="631.5" font-size="15.5" font-weight="bold" fill="#1A202C">y limpieza</text>
+<text x="392" y="604.0" font-size="15.5" font-weight="bold" fill="#1A202C">Conversión</text>
+<text x="392" y="623.0" font-size="15.5" font-weight="bold" fill="#1A202C">y limpieza</text>
+<text x="392" y="642.0" font-size="12.5" fill="#2D3748">→ Markdown</text>
 <rect x="528" y="573" width="180" height="95" rx="9" fill="#000" opacity="0.07"/>
 <rect x="526" y="570" width="180" height="95" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
 <g transform="translate(538,601.5) scale(1.3333)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></g>
 <text x="580" y="604.0" font-size="15.5" font-weight="bold" fill="#1A202C">Fragmentos</text>
 <text x="580" y="623.0" font-size="15.5" font-weight="bold" fill="#1A202C">padre / hijo</text>
-<text x="580" y="642.0" font-size="12.5" fill="#2D3748">y tablas</text>
-<rect x="726" y="573" width="128" height="95" rx="9" fill="#000" opacity="0.07"/>
-<rect x="724" y="570" width="128" height="95" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
+<text x="580" y="642.0" font-size="12.5" fill="#2D3748">y tablas → JSONL</text>
+<rect x="726" y="573" width="150" height="95" rx="9" fill="#000" opacity="0.07"/>
+<rect x="724" y="570" width="150" height="95" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
 <g transform="translate(736,601.5) scale(1.3333)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g>
-<text x="778" y="622.0" font-size="15.5" font-weight="bold" fill="#1A202C">Índices</text>
-<rect x="882" y="573" width="300" height="95" rx="9" fill="#000" opacity="0.07"/>
-<rect x="880" y="570" width="300" height="95" rx="9" fill="#EEF0F3" stroke="#5A6270" stroke-width="1.7"/>
-<g transform="translate(892,601.5) scale(1.3333)" fill="none" stroke="#5A6270" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 21h12M4 7h16"/><path d="M7 7l-3.5 7h7zM17 7l-3.5 7h7z"/></g>
-<text x="934" y="605.0" font-size="15.5" font-weight="bold" fill="#1A202C">Requisitos y reglas</text>
-<text x="934" y="624.0" font-size="12.5" fill="#2D3748">elaborados a partir de la</text>
-<text x="934" y="641.0" font-size="12.5" fill="#2D3748">Resolución 0312 de 2019</text>
+<text x="778" y="605.0" font-size="15.5" font-weight="bold" fill="#1A202C">Índices</text>
+<text x="778" y="624.0" font-size="12.5" fill="#2D3748">ChromaDB</text>
+<text x="778" y="641.0" font-size="12.5" fill="#2D3748">y BM25</text>
+<rect x="902" y="573" width="280" height="95" rx="9" fill="#000" opacity="0.07"/>
+<rect x="900" y="570" width="280" height="95" rx="9" fill="#EEF0F3" stroke="#5A6270" stroke-width="1.7"/>
+<g transform="translate(912,601.5) scale(1.3333)" fill="none" stroke="#5A6270" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 21h12M4 7h16"/><path d="M7 7l-3.5 7h7zM17 7l-3.5 7h7z"/></g>
+<text x="954" y="605.0" font-size="15.5" font-weight="bold" fill="#1A202C">Requisitos y reglas</text>
+<text x="954" y="624.0" font-size="12.5" fill="#2D3748">JSON, elaborados a partir de</text>
+<text x="954" y="641.0" font-size="12.5" fill="#2D3748">la Resolución 0312 de 2019</text>
 <path d="M320,617 L338,617" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
 <path d="M508,617 L526,617" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
 <path d="M706,617 L724,617" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
-<path d="M788.0,570 L788.0,535" fill="none" stroke="#4A5568" stroke-width="1.7"/>
-<path d="M283.0,535 L788.0,535" fill="none" stroke="#4A5568" stroke-width="1.7"/>
+<path d="M799.0,570 L799.0,535" fill="none" stroke="#4A5568" stroke-width="1.7"/>
+<path d="M283.0,535 L799.0,535" fill="none" stroke="#4A5568" stroke-width="1.7"/>
 <path d="M283.0,535 L283.0,493" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
 <path d="M484.5,535 L484.5,493" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
 <path d="M686.0,535 L686.0,493" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
-<path d="M1030.0,570 L1030.0,535" fill="none" stroke="#4A5568" stroke-width="1.7"/>
+<path d="M1040.0,570 L1040.0,535" fill="none" stroke="#4A5568" stroke-width="1.7"/>
 <path d="M887.5,535 L1089.0,535" fill="none" stroke="#4A5568" stroke-width="1.7"/>
 <path d="M887.5,535 L887.5,493" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
 <path d="M1089.0,535 L1089.0,493" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
