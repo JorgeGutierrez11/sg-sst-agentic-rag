@@ -78,6 +78,15 @@ Retoman el problema, el aporte y el resultado validado, en este orden, y cierran
 - **Cifras:** siempre con su montaje (conjunto, n, herramienta) y su interpretación. Ninguna cifra queda suelta.
 - **Conectores:** de causa o de contraste («Sobre esta base», «Sin embargo», «Por ello»), no de relleno.
 
+### 3.1 Lector externo (regla de Jorge, 2026-12-13)
+
+El texto se escribe para un lector que no conoce el proyecto. LOD hace lo mismo: define RDF, LOD y ontología antes de usarlos y explica la DGT y el NAP antes de presentar su sistema.
+- **Siglas:** cada sigla se desarrolla en su primera aparición en el cuerpo (LLM, RAG, SST, ARES).
+- **Normas:** cada norma se nombra junto con lo que regula la primera vez («la Resolución 1843 de 2025, sobre evaluaciones médicas ocupacionales»).
+- **Sin rótulos internos:** no se usan «bloque C», «sección D», «Agente 1», «D-01» ni nombres de archivos o funciones. Se remite a títulos reales de la ponencia o a figuras.
+- **Cada componente se explica por su papel:** qué entra, qué hace y qué sale, antes de cualquier nombre técnico.
+- **Ninguna afirmación depende de conocer el código, el libro o las reuniones del equipo.**
+
 ## 4. Reglas contra la redundancia
 
 Cada dato tiene **una sola casa**. Las demás secciones lo resumen o remiten a ella; no lo vuelven a contar.
@@ -142,4 +151,5 @@ La regla de la §5 se aplica también a lo que se imite de la referencia.
 6. ¿Las frases están entre 15 y 30 palabras?
 7. ¿Las figuras y tablas se anuncian e interpretan?
 8. ¿Los términos coinciden con el glosario (§7)?
+8b. ¿Un lector que no conoce el proyecto entiende cada frase sin consultar nada más (§3.1)?
 9. ¿El bloque cabe en su presupuesto de palabras? Si no, se deja un comentario de reducción (D-02).

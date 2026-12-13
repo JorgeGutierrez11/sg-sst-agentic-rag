@@ -120,6 +120,12 @@ Detalle en `secciones/00-preparacion.md` §6.
 - D-04: el presupuesto de palabras es una guía.
 - D-05: las referencias nuevas, lo más recientes posible.
 
+## Comentarios para la reunión con Nelson
+
+1. **Pregunta de investigación:** no aparece en la ponencia. Propuesta: plantearla en la Introducción, en la frase del aporte, y responderla en las Conclusiones con dos o tres cifras clave. Depende de que se cierren las cifras ARES (punto 2).
+2. **Introducción:** con la nueva sección de fundamentos, el párrafo que cita a Tran [4] y Lewis [5] queda repetido.
+3. **Libro:** faltan Videsjorden et al. en la lista de referencias y la fecha y los autores de Pabón Trujillo et al. están mal (ver `secciones/A-fundamentos.md` §4).
+
 ## Puntos por aclarar, uno a uno
 
 1. [x] Acceso al documento vigente.

@@ -1,6 +1,6 @@
 # Bloque A — Fundamentos y trabajos relacionados
 
-**Estado:** brief y borrador v1, 2026-12-13. Pendiente de la revisión de Jorge.
+**Estado:** brief y borrador v2, 2026-12-13. Pendiente de la validación de Jorge.
 **Convención:** [V] verificado; [L] tomado del libro sin verificar en la fuente; [P] pendiente.
 
 ## 1. Decisiones
@@ -19,24 +19,34 @@
 
 **Coordinación con Nelson (comentario en el Word):** el segundo párrafo de la Introducción ya menciona a Tran [4] y Lewis [5]. Con esta sección, esa parte de la Introducción debe quedarse solo con el problema (Osorio-Vasco [3]) para no repetir (guía §4).
 
-## 3. Borrador v1
+## 3. Borrador v2 (lector externo)
+
+**Cambios frente a v1** (regla de la guía §3.1). La estructura se mantiene (definición → trabajos relacionados → vacío → puente); cambia el contenido:
+1. **Motivación de RAG:** se abre con la limitación del LLM (fuente y actualización). Sin ella, el lector no sabe qué problema resuelve RAG.
+2. **Siglas:** LLM se desarrolla en su primera aparición, igual que «seguridad y salud en el trabajo». «Alucinación» se define en la misma frase.
+3. **Normas:** las Resoluciones 1843 y 3461 se nombran por lo que regulan, no solo por su número.
+4. **Sin rótulos internos:** desaparece «(sección D)».
+5. **Los dos componentes se describen por su papel:** qué decide el LLM y qué deciden las reglas, en lugar de «flujo controlado» y «módulo determinista».
+6. **Trabajos relacionados:** cada uno dice qué hizo y en qué se diferencia de NormIA.
 
 > **Fundamentos y trabajos relacionados**
 >
-> La generación aumentada por recuperación (RAG) condiciona la respuesta de un modelo de lenguaje a pasajes recuperados de una colección documental externa, que pueden citarse [@lewis2020]. Sus variantes añaden etapas antes y después de la recuperación, como la reformulación de la consulta y el reordenamiento de candidatos [@gao2023]. En gestión de la seguridad, Kim encontró que RAG supera al ajuste fino (*fine-tuning*) en actualización del conocimiento y trazabilidad de las respuestas [@kim2024]. Ambas condiciones son necesarias en normas que cambian, como ocurrió en 2025 con las Resoluciones 1843 y 3461 [13], [14].
+> Los modelos de lenguaje de gran escala (LLM) generan texto a partir del conocimiento adquirido durante su entrenamiento. Por ello, difícilmente indican la fuente de una afirmación, y actualizar su conocimiento exige reentrenarlos [@lewis2020]. La generación aumentada por recuperación (RAG) aborda ambas limitaciones. Antes de responder, recupera pasajes de una colección documental externa y condiciona la respuesta a ellos, de modo que cada afirmación puede remitirse a su fuente [@lewis2020]. Las variantes posteriores añaden etapas antes y después de la recuperación, como la reformulación de la consulta del usuario y el reordenamiento de los pasajes recuperados [@gao2023]. En gestión de la seguridad, Kim encontró que RAG supera al ajuste fino (*fine-tuning*) de un LLM en actualización del conocimiento y trazabilidad de las respuestas [@kim2024]. Ambas condiciones son necesarias en el SG-SST, cuyo marco normativo incorporó en 2025 nuevas resoluciones sobre evaluaciones médicas ocupacionales y comités de convivencia laboral [13], [14].
 >
-> Un agente basado en LLM usa el modelo como núcleo de decisión y lo complementa con módulos de perfil, memoria, planificación y acción [@wang2024]. Su incorporación al flujo de RAG da lugar al RAG agéntico, cuya autonomía va desde flujos orquestados con decisiones puntuales del modelo hasta sistemas que planifican su propio proceso [@singh2025]. NormIA se ubica en el primer extremo: su agente de consulta normativa juzga la relevancia de la evidencia y redacta la respuesta dentro de un flujo controlado. El diagnóstico, en cambio, se resuelve con un módulo determinista (sección D).
+> Un agente basado en LLM es un sistema que usa el modelo como núcleo de decisión y lo complementa con módulos de perfil, memoria, planificación y acción [@wang2024]. Cuando un agente controla etapas del flujo de RAG, por ejemplo decidir si los pasajes recuperados bastan para responder, se habla de RAG agéntico. Su autonomía va desde flujos predefinidos con decisiones puntuales del modelo hasta sistemas que planifican su propio proceso [@singh2025]. NormIA se ubica en el primer extremo. Su agente de consulta normativa sigue un flujo predefinido en el que el LLM reformula la consulta, juzga la relevancia de los pasajes recuperados y redacta la respuesta. Su módulo de diagnóstico, en cambio, aplica reglas derivadas de la Resolución 0312 de 2019 y usa el LLM solo para interpretar respuestas abiertas y redactar las brechas encontradas.
 >
-> En seguridad ocupacional, Tran et al. usaron LLM para extraer obligaciones de regulaciones de construcción, sin ofrecer consulta en lenguaje natural ni diagnóstico [@tran2024]. Videsjorden et al. proponen agentes LLM como apoyo a la auditoría legal y señalan como retos la confianza, la interpretación del contexto y la validez de las salidas [@videsjorden2025]. Magesh et al. midieron tasas de alucinación superiores al 17 % en herramientas jurídicas comerciales basadas en RAG [@magesh2025], lo que motiva validar la evidencia antes de responder.
+> En seguridad ocupacional, Tran et al. usaron LLM para extraer obligaciones de regulaciones de seguridad en construcción, sin ofrecer consulta en lenguaje natural ni diagnóstico de cumplimiento [@tran2024]. Videsjorden et al. proponen agentes LLM para auditar el cumplimiento de requisitos legales y señalan como retos la confianza, la interpretación del contexto y la validez de las salidas [@videsjorden2025]. Magesh et al. midieron tasas de alucinación, es decir, afirmaciones sin respaldo en las fuentes, superiores al 17 % en herramientas jurídicas comerciales basadas en RAG [@magesh2025]. Este hallazgo motiva validar los pasajes recuperados antes de responder.
 >
-> En Colombia, la digitalización de la SST se ha descrito en torno a plataformas de capacitación, monitoreo de riesgos y análisis predictivo [@pabon2025]. En la revisión realizada no se identificaron sistemas que combinen consulta normativa basada en RAG con diagnóstico de los Estándares Mínimos para MiPymes de riesgo I. Sobre esta base, la siguiente sección presenta la arquitectura de NormIA.
+> En Colombia, la digitalización de la seguridad y salud en el trabajo se ha descrito en torno a plataformas de capacitación, monitoreo de riesgos y análisis predictivo [@pabon2025]. En la revisión realizada no se identificaron sistemas que combinen consulta normativa basada en RAG con diagnóstico de los Estándares Mínimos para MiPymes de riesgo I. Sobre esta base, la siguiente sección presenta la arquitectura de NormIA.
 
-**Revisión contra la guía (§8)** (medida con script):
-- **Prueba de borrado:** cada frase aporta una definición, un dato o un razonamiento.
-- **Expresiones prohibidas:** no quedan muletillas, adjetivos de valor ni «permite».
-- **Glosario:** se usan «agente de consulta normativa» y «módulo».
-- **Extensión y frases:** 326 palabras, frases de 11 a 30 palabras.
-- **Si hay que recortar:** el primer candidato es la frase de Videsjorden.
+**Revisión contra la guía (§8, medida con script):** 445 palabras; frases de 7 a 30 palabras.
+- **Presupuesto:** +145 palabras sobre las ~300. Es el costo de la regla del lector externo. Si la ponencia supera las 13 páginas, se deja un comentario de reducción (D-02). Los primeros candidatos a recortar son la frase de Videsjorden y la de Gao.
+- **Pendiente [P]:** la frase sobre las limitaciones del LLM parafrasea la motivación del resumen de Lewis et al. (acceso a la procedencia y actualización del conocimiento como problemas abiertos). Hay que confirmarla contra el texto al integrar.
+
+<details><summary>Borrador v1 (histórico)</summary>
+
+Ver el commit `9b7d2e4`.
+</details>
 
 ## 4. Referencias del bloque
 
