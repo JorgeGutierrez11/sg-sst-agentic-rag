@@ -44,7 +44,14 @@ La justificación necesita un criterio explícito. Además, ese criterio **no pu
 3. **Riesgo de alucinación en el dominio jurídico [V, fuente externa].** Incluso las herramientas jurídicas comerciales con RAG alucinan en más del 17 % de las consultas [@magesh2025]. En un diagnóstico, una alucinación es un falso cumplimiento o una brecha inventada. Por eso el LLM queda fuera de la decisión.
 4. **El diagnóstico es declarativo [I].** El sistema solo conoce lo que la empresa declara; no puede inspeccionar su evidencia documental. Contrastar cada punto con el corpus mediante RAG, como preveía la EISI, devolvería el texto de la norma que el catálogo ya codifica. No verificaría la situación real de la empresa.
 5. **Principio de mínima complejidad [V, fuentes externas].** Anthropic recomienda empezar por la solución más simple y añadir complejidad solo cuando mejore los resultados de forma demostrable [@anthropic2024agents]. Kapoor et al. muestran que agentes complejos no superan a líneas base simples cuando se controla el costo [@kapoor2025].
-6. **Alcance y limitaciones del proyecto [P].** El texto aportado por Jorge (2026-12-13) dice que el proceso real de diagnóstico no se podía optimizar con autonomía agéntica dentro del alcance del proyecto. Falta saber **cuándo y por qué se descartó el RAG del diagnóstico** (tiempo, pruebas, recomendación del director). Eso alimenta el punto 7 del checklist (desviaciones frente a la EISI).
+6. **La decisión de diseño fue temprana y explícita [V].** El documento `docs/decisiones/respuesta-propuesta-agente-diagnostico-sg-sst.md` (añadido en el commit `690d594` del 2026-09-27; ya no está en el árbol actual) respondió a la propuesta del compañero y a los comentarios de revisión:
+   - definió un «Motor determinístico» para «Evaluar entradas tipadas de forma reproducible, sin LLM ni retrieval»;
+   - definió un «Puerto de evidencia» para «Obtener citas y trazas del RAG sin influir en la decisión»;
+   - estableció que la salida sería una «autoevaluación orientativa basada en declaraciones», porque sin documentos el sistema «no puede afirmar cumplimiento»;
+   - fijó un orden en el que el paso 5 («Integrar el RAG únicamente como evidencia y explicación») y el paso 6 («Construir la orquestación LangGraph») venían después del motor y nunca se implementaron.
+
+   La decisión de usar solo la autodeclaración de la empresa como evidencia es anterior (memoria del proyecto, 2026-09-07).
+7. **Alcance y limitaciones del proyecto [P].** El texto aportado por Jorge (2026-12-13) dice que el proceso real de diagnóstico no se podía optimizar con autonomía agéntica dentro del alcance del proyecto. El punto 6 ya fecha el diseño determinista. Falta saber **por qué no se implementaron los pasos 5 y 6** (tiempo, prioridad, recomendación del director). Eso alimenta el punto 7 del checklist (desviaciones frente a la EISI).
 
 ## 5. Coherencia con el «agente de consulta» (riesgo H-03)
 
@@ -65,7 +72,7 @@ Con la definición estricta de Anthropic, la consulta también es un flujo prede
 | EISI | Implementado | Estado |
 |---|---|---|
 | Agente conversacional | Módulo con formulario guiado y retroalimentación final | Desviación justificada (§4) |
-| Contraste de cada punto con RAG | Sin RAG; el catálogo codifica los requisitos y sus fuentes | Desviación justificada (§4.4) [P: fecha y motivo] |
+| Contraste de cada punto con RAG | Sin RAG; el catálogo codifica los requisitos y sus fuentes | Desviación justificada (§4.4, §4.6) [P: motivo de no implementar el paso 5] |
 | Reporte por requisito y resumen ejecutivo | Reporte orientativo, matriz del art. 27 y análisis de brechas | [P] Verificar en el bloque D que exista el resumen ejecutivo |
 
 ## 7. Borrador de párrafo para la ponencia (~120 palabras, sujeto al presupuesto del bloque D)
