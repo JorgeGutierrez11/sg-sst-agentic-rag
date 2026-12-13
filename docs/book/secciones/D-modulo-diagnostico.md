@@ -42,7 +42,7 @@ Estilo de las Figuras 1 y 2: marcadores ①–⑤, chip «LLM» y datos almacena
 >
 > El módulo de diagnóstico estima el nivel de cumplimiento de los Estándares Mínimos del SG-SST a partir de lo que la empresa declara en un cuestionario guiado. A diferencia del agente de consulta, sus decisiones las toman reglas definidas en catálogos elaborados a partir de la Resolución 0312 de 2019 [2]. La Figura 3 resume su flujo en cinco pasos.
 >
-> En el perfil y la selección del catálogo (Figura 3, ①), el módulo verifica que la empresa sea de riesgo I y elige el catálogo según su número de trabajadores. Cada catálogo reúne los estándares que la norma exige a ese tamaño de empresa: 7 para empresas de 1 a 10 trabajadores, 21 para las de 11 a 50 y 60 para las de más de 50. Cada estándar incluye su criterio oficial, su modo de verificación, su fuente normativa y las preguntas que lo evalúan.
+> En el perfil y la selección del catálogo (Figura 3, ①), el módulo verifica que la empresa sea de riesgo I y elige el catálogo según su número de trabajadores. Cada catálogo reúne los estándares que la norma exige a ese tamaño de empresa. Son 7 para empresas de 1 a 10 trabajadores, 21 para las de 11 a 50 y 60 para las de más de 50. Cada estándar incluye su criterio oficial, su modo de verificación, su fuente normativa y las preguntas que lo evalúan.
 >
 > En el cuestionario (Figura 3, ②), el usuario responde los requisitos uno a uno y puede repetir los ya respondidos. Las preguntas admiten respuestas de sí o no, numéricas, de texto y de selección. Muchas dependen de una respuesta anterior: una pregunta se activa o se omite según lo que el usuario contestó en la pregunta de la que depende. Así, cada empresa solo responde las preguntas pertinentes a su situación.
 >
@@ -52,9 +52,9 @@ Estilo de las Figuras 1 y 2: marcadores ①–⑤, chip «LLM» y datos almacena
 >
 > En el puntaje y el informe (Figura 3, ⑤), los estados se proyectan sobre la tabla de valores del artículo 27. Los estándares que no aplican reciben su valor completo, como prevé el artículo 27. La información insuficiente se califica con cero, por criterio conservador. El total se clasifica según el artículo 28: crítico por debajo de 60, moderadamente aceptable entre 60 y 85 y aceptable por encima de 85 [2]. Para cada brecha, un LLM redacta una explicación y una acción orientativa a partir del requisito, el criterio y la fuente que fija el catálogo. Si el modelo falla, se usa una plantilla. El resultado es un informe en PDF con el resumen, la valoración, la tabla de valores, las brechas y las referencias normativas. El informe no prioriza las brechas y advierte que no constituye una auditoría ni una certificación.
 >
-> El diseño inicial preveía un agente que contrastara cada requisito con el corpus mediante RAG. Se optó por un módulo determinista por tres razones. Primero, la Resolución 0312 prescribe los estándares, su ponderación y los planes de mejora, de modo que no queda una decisión abierta para la autonomía de un modelo [2]. Segundo, un diagnóstico debe ser reproducible y trazable, y aun las herramientas jurídicas con RAG alucinan en más del 17 % de las consultas [@magesh2025]. Tercero, el diagnóstico es declarativo: recuperar la norma no verifica la situación real de la empresa.
+> El diseño inicial preveía un agente que contrastara cada requisito con el corpus mediante RAG. Se optó por un módulo determinista por tres razones. Primero, la Resolución 0312 prescribe los estándares, su ponderación y los planes de mejora [2]. No queda, por tanto, una decisión abierta para la autonomía de un modelo. Segundo, un diagnóstico debe ser reproducible y trazable, y aun las herramientas jurídicas con RAG alucinan en más del 17 % de las consultas [@magesh2025]. Tercero, el diagnóstico es declarativo: recuperar la norma no verifica la situación real de la empresa.
 
-**Medición (script):** 570 palabras; frase máxima de 37; frases > 30: 1. La ponencia actual dedica ~190 palabras a esta subsección.
+**Medición (script):** 570 palabras; frase máxima de 30; frases > 30: 0. La ponencia actual dedica ~190 palabras a esta subsección.
 
 ## 5. Referencias del bloque
 
