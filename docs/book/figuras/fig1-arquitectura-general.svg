@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="665" viewBox="0 0 1200 665" font-family="Arial, Liberation Sans, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4A5568"/>
+    </marker>
+    <style>
+      .band{fill:#F7F8FA;stroke:#CBD2DC;stroke-width:1}
+      .own{fill:#E3F0FB;stroke:#2B6CB0;stroke-width:1.6}
+      .store{fill:#FFF4DE;stroke:#B7791F;stroke-width:1.6}
+      .ext{fill:#F1E8FB;stroke:#6B46C1;stroke-width:1.6;stroke-dasharray:7 4}
+      .neutral{fill:#EDEFF2;stroke:#5A6270;stroke-width:1.6}
+      .out{fill:#E6F6EC;stroke:#2F855A;stroke-width:1.6}
+      .t{font-size:16px;font-weight:bold;fill:#1A202C;text-anchor:middle}
+      .s{font-size:13px;fill:#2D3748;text-anchor:middle}
+      .lay{font-size:15px;font-weight:bold;fill:#1A202C}
+      .lays{font-size:12.5px;fill:#4A5568}
+      .mk{font-size:15px;font-weight:bold;fill:#FFFFFF;text-anchor:middle}
+      .ln{fill:none;stroke:#4A5568;stroke-width:1.6}
+      .lnd{fill:none;stroke:#6B46C1;stroke-width:1.6;stroke-dasharray:6 4}
+      .note{font-size:12.5px;font-style:italic;fill:#4A5568;text-anchor:middle}
+    </style>
+  </defs>
+
+  <!-- Bands -->
+  <rect class="band" x="10" y="10" width="1180" height="130" rx="8"/>
+  <rect class="band" x="10" y="150" width="1180" height="200" rx="8"/>
+  <rect class="band" x="10" y="360" width="1180" height="145" rx="8"/>
+  <rect class="band" x="10" y="515" width="1180" height="140" rx="8"/>
+
+  <!-- Layer labels with markers -->
+  <g>
+    <circle cx="36" cy="64" r="14" fill="#2D3748"/><text class="mk" x="36" y="69">D</text>
+    <text class="lay" x="58" y="69">Aplicación</text>
+    <circle cx="36" cy="205" r="14" fill="#2D3748"/><text class="mk" x="36" y="210">C</text>
+    <text class="lay" x="58" y="210">Servicios</text>
+    <circle cx="36" cy="414" r="14" fill="#2D3748"/><text class="mk" x="36" y="419">B</text>
+    <text class="lay" x="58" y="419">Persistencia</text>
+    <circle cx="36" cy="570" r="14" fill="#2D3748"/><text class="mk" x="36" y="575">A</text>
+    <text class="lay" x="58" y="575">Preparación</text>
+    <text class="lays" x="58" y="593">(fuera de línea)</text>
+  </g>
+
+  <!-- D: Aplicación -->
+  <rect class="neutral" x="200" y="40" width="200" height="70" rx="8"/>
+  <text class="t" x="300" y="70">Usuario</text>
+  <text class="s" x="300" y="90">MiPyme de riesgo I</text>
+  <rect class="own" x="460" y="40" width="200" height="70" rx="8"/>
+  <text class="t" x="560" y="80">Interfaz web</text>
+  <rect class="own" x="720" y="40" width="220" height="70" rx="8"/>
+  <text class="t" x="830" y="70">API REST única</text>
+  <text class="s" x="830" y="90">consulta y diagnóstico</text>
+  <path class="ln" d="M400,75 L460,75" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <path class="ln" d="M660,75 L720,75" marker-start="url(#ah)" marker-end="url(#ah)"/>
+
+  <!-- API to services -->
+  <path class="ln" d="M830,110 L830,176"/>
+  <path class="ln" d="M330,176 L940,176"/>
+  <path class="ln" d="M330,176 L330,200" marker-end="url(#ah)"/>
+  <path class="ln" d="M940,176 L940,200" marker-end="url(#ah)"/>
+
+  <!-- C: Servicios -->
+  <rect class="own" x="190" y="200" width="280" height="95" rx="8"/>
+  <text class="t" x="330" y="232">Agente de consulta</text>
+  <text class="t" x="330" y="252">normativa</text>
+  <text class="s" x="330" y="276">pregunta → respuesta citada</text>
+
+  <rect class="ext" x="530" y="210" width="160" height="75" rx="8"/>
+  <text class="t" x="610" y="242">LLM</text>
+  <text class="s" x="610" y="263">servicio externo</text>
+
+  <rect class="own" x="750" y="200" width="290" height="95" rx="8"/>
+  <text class="t" x="895" y="232">Módulo de diagnóstico</text>
+  <text class="s" x="895" y="254">respuestas del cuestionario →</text>
+  <text class="s" x="895" y="272">estado de requisitos y puntaje</text>
+
+  <rect class="out" x="1075" y="215" width="100" height="65" rx="8"/>
+  <text class="t" x="1125" y="244">Informe</text>
+  <text class="t" x="1125" y="264">PDF</text>
+  <path class="ln" d="M1040,247 L1075,247" marker-end="url(#ah)"/>
+
+  <path class="ln" d="M470,247 L530,247" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <path class="lnd" d="M750,247 L690,247" marker-end="url(#ah)"/>
+
+  <text class="note" x="610" y="333">Estado de conversaciones y sesiones: en memoria del servicio</text>
+
+  <!-- Services to persistence -->
+  <path class="ln" d="M330,295 L330,345"/>
+  <path class="ln" d="M285,345 L670,345"/>
+  <path class="ln" d="M285,345 L285,375" marker-end="url(#ah)"/>
+  <path class="ln" d="M478,345 L478,375" marker-end="url(#ah)"/>
+  <path class="ln" d="M670,345 L670,375" marker-end="url(#ah)"/>
+  <path class="ln" d="M940,295 L940,345"/>
+  <path class="ln" d="M882,345 L1078,345"/>
+  <path class="ln" d="M882,345 L882,375" marker-end="url(#ah)"/>
+  <path class="ln" d="M1078,345 L1078,375" marker-end="url(#ah)"/>
+
+  <!-- B: Persistencia -->
+  <rect class="store" x="195" y="375" width="180" height="80" rx="8"/>
+  <text class="t" x="285" y="408">Índice vectorial</text>
+  <text class="s" x="285" y="430">fragmentos hijo y tablas</text>
+  <rect class="store" x="390" y="375" width="176" height="80" rx="8"/>
+  <text class="t" x="478" y="408">Índice léxico</text>
+  <text class="s" x="478" y="430">BM25</text>
+  <rect class="store" x="581" y="375" width="178" height="80" rx="8"/>
+  <text class="t" x="670" y="408">Fragmentos</text>
+  <text class="t" x="670" y="428">padre</text>
+  <rect class="store" x="792" y="375" width="180" height="80" rx="8"/>
+  <text class="t" x="882" y="408">Catálogos de</text>
+  <text class="t" x="882" y="428">requisitos</text>
+  <rect class="store" x="988" y="375" width="180" height="80" rx="8"/>
+  <text class="t" x="1078" y="408">Tabla de valores</text>
+  <text class="s" x="1078" y="430">art. 27, Res. 0312</text>
+
+  <!-- A to B -->
+  <path class="ln" d="M720,545 L720,500 L285,500"/>
+  <path class="ln" d="M285,500 L285,455" marker-end="url(#ah)"/>
+  <path class="ln" d="M478,500 L478,455" marker-end="url(#ah)"/>
+  <path class="ln" d="M670,500 L670,455" marker-end="url(#ah)"/>
+  <path class="ln" d="M980,545 L980,500"/>
+  <path class="ln" d="M882,500 L1078,500"/>
+  <path class="ln" d="M882,500 L882,455" marker-end="url(#ah)"/>
+  <path class="ln" d="M1078,500 L1078,455" marker-end="url(#ah)"/>
+
+  <!-- A: Preparación -->
+  <rect class="neutral" x="195" y="545" width="110" height="85" rx="8"/>
+  <text class="t" x="250" y="582">Normas</text>
+  <text class="s" x="250" y="602">DOCX</text>
+  <rect class="own" x="330" y="545" width="140" height="85" rx="8"/>
+  <text class="t" x="400" y="582">Conversión</text>
+  <text class="t" x="400" y="602">y limpieza</text>
+  <rect class="own" x="495" y="545" width="150" height="85" rx="8"/>
+  <text class="t" x="570" y="574">Fragmentos</text>
+  <text class="t" x="570" y="594">padre / hijo</text>
+  <text class="s" x="570" y="614">y tablas</text>
+  <rect class="own" x="670" y="545" width="100" height="85" rx="8"/>
+  <text class="t" x="720" y="592">Índices</text>
+  <path class="ln" d="M305,587 L330,587" marker-end="url(#ah)"/>
+  <path class="ln" d="M470,587 L495,587" marker-end="url(#ah)"/>
+  <path class="ln" d="M645,587 L670,587" marker-end="url(#ah)"/>
+
+  <rect class="neutral" x="800" y="545" width="360" height="85" rx="8"/>
+  <text class="t" x="980" y="578">Requisitos y reglas</text>
+  <text class="s" x="980" y="600">elaborados a partir de la Resolución 0312 de 2019</text>
+</svg>

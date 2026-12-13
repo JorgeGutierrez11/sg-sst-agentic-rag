@@ -31,4 +31,9 @@
 
 ## Bloque B — Arquitectura general
 
-Se completa al cerrar el borrador del bloque B.
+| ✔ | Clave | Qué verificar | Estado |
+|---|---|---|---|
+| [ ] | chroma | Nombre oficial, URL del repositorio y versión usada (`chromadb==1.5.9`, en `requirements.txt`), con fecha de acceso. | [P] |
+| [ ] | deepseek | Qué modelo servía `deepseek-chat` en las fechas de las pruebas (documentación o *changelog* de la API) y fecha de acceso. | [P] |
+| [ ] | [7] Qwen3-Embedding | Que el enlace actual de la ponencia (`https://arXiv.2506.05176`) está mal formado; debe ser `https://arxiv.org/abs/2506.05176`. | Ya está en la ponencia |
+| [ ] | [8] BM25 | Nada nuevo. | Ya está en la ponencia |

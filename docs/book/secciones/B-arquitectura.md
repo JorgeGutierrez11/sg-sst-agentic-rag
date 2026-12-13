@@ -1,6 +1,6 @@
 # Bloque B — Arquitectura general
 
-**Estado:** brief y borrador v1, 2026-12-13. Pendiente de la validación de Jorge.
+**Estado:** borrador v1 validado por Jorge (2026-12-13) con ajustes por la figura; Figura 1 dibujada en `figuras/fig1-arquitectura-general.svg`.
 **Convención:** [V] verificado en código; [I] interpretación; [P] pendiente.
 
 ## 1. Función del bloque y ubicación
@@ -50,7 +50,7 @@ Cuatro capas horizontales, de abajo arriba, con flechas de datos:
 3. **Servicios:** agente de consulta normativa | módulo de diagnóstico | LLM externo (DeepSeek), como caja lateral que usan ambos.
 4. **Aplicación:** API REST única → interfaz web; el informe PDF sale del módulo de diagnóstico.
 
-Una nota en la figura indicará que el estado de las conversaciones y de las sesiones está en memoria. No lleva nombres de archivos, solo componentes. Se dibuja cuando se valide el texto.
+Una nota en la figura indicará que el estado de las conversaciones y de las sesiones está en memoria. No lleva nombres de archivos, solo componentes. **Dibujada:** `figuras/fig1-arquitectura-general.svg` (y `.png` de respaldo). Comprobación en ambos sentidos: cada capa A–D tiene su párrafo y cada elemento del texto aparece en la figura.
 
 ## 4. Borrador v1
 
@@ -58,15 +58,15 @@ Una nota en la figura indicará que el estado de las conversaciones y de las ses
 >
 > NormIA se organizó en cuatro capas que separan la preparación del conocimiento normativo, su almacenamiento, los componentes que responden al usuario y el acceso a ellos (Figura 1). Esta separación persigue tres propiedades. La primera es la trazabilidad: cada respuesta del agente de consulta y cada resultado del diagnóstico remiten a una norma y a un artículo. La segunda es la independencia entre procesamiento y uso: el corpus se procesa una sola vez, y durante la operación el sistema solo consulta índices ya construidos. La tercera es un acceso único: ambos componentes se exponen a través de la misma interfaz de programación.
 >
-> La capa de preparación transforma los documentos normativos en unidades recuperables. Los documentos se convierten a texto estructurado y sus tablas se extraen como unidades independientes. El texto se divide en fragmentos padre, que conservan artículos completos cuando la estructura lo permite, y en fragmentos hijo de hasta 350 tokens (ver «Construcción del corpus normativo»). Este proceso se ejecuta fuera de línea y su resultado se valida antes de publicarse.
+> La capa de preparación (Figura 1, A) transforma los documentos normativos en unidades recuperables. Los documentos se convierten a texto estructurado y sus tablas se extraen como unidades independientes. El texto se divide en fragmentos padre, que conservan artículos completos cuando la estructura lo permite, y en fragmentos hijo de hasta 350 tokens (ver «Construcción del corpus normativo»). Este proceso se ejecuta fuera de línea y su resultado se valida antes de publicarse. Por separado, los requisitos de los Estándares Mínimos y su tabla de valores se codificaron en catálogos elaborados a partir de la Resolución 0312 de 2019 [2].
 >
-> La capa de persistencia almacena cinco recursos. Un índice vectorial en ChromaDB [@chroma] guarda la representación semántica de los fragmentos hijo y de las tablas, calculada con Qwen3-Embedding-0.6B [7]. Un índice léxico BM25 [8] indexa las mismas unidades para recuperar coincidencias exactas de términos jurídicos. Los fragmentos padre se conservan aparte para devolver al modelo el artículo completo. Los catálogos de requisitos y la tabla de valores del artículo 27 de la Resolución 0312 de 2019 [2] codifican las reglas del diagnóstico.
+> La capa de persistencia (Figura 1, B) almacena cinco recursos. Un índice vectorial en ChromaDB [@chroma] guarda la representación semántica de los fragmentos hijo y de las tablas, calculada con Qwen3-Embedding-0.6B [7]. Un índice léxico BM25 [8] indexa las mismas unidades para recuperar coincidencias exactas de términos jurídicos. Los fragmentos padre se conservan aparte para devolver al modelo el artículo completo. Los catálogos de requisitos y la tabla de valores del artículo 27 contienen las reglas del diagnóstico.
 >
-> La capa de servicios contiene los dos componentes. El agente de consulta normativa recibe una pregunta en lenguaje natural, recupera evidencia de ambos índices y genera una respuesta citada. El módulo de diagnóstico recibe las respuestas de la empresa a un cuestionario y devuelve el estado de cada requisito, el puntaje y un informe en PDF. Ambos usan el mismo LLM, consumido como servicio externo [@deepseek]: el agente para razonar y redactar, y el módulo solo para interpretar respuestas abiertas y redactar brechas. El estado de las conversaciones y de los diagnósticos en curso se mantiene en la memoria del servicio, por lo que no persiste entre reinicios.
+> La capa de servicios (Figura 1, C) contiene los dos componentes. El agente de consulta normativa recibe una pregunta en lenguaje natural, recupera evidencia de ambos índices y genera una respuesta citada. El módulo de diagnóstico recibe las respuestas de la empresa a un cuestionario y devuelve el estado de cada requisito, el puntaje y un informe en PDF. Ambos usan el mismo LLM, consumido como servicio externo [@deepseek]: el agente para razonar y redactar, y el módulo solo para interpretar respuestas abiertas y redactar brechas. El estado de las conversaciones y de los diagnósticos en curso se mantiene en la memoria del servicio, por lo que no persiste entre reinicios.
 >
-> La capa de aplicación expone ambos componentes mediante una API REST y una interfaz web, descritas en «Integración y despliegue». Las dos secciones siguientes detallan el agente de consulta normativa y el módulo de diagnóstico.
+> La capa de aplicación (Figura 1, D) expone ambos componentes mediante una API REST y una interfaz web, descritas en «Integración y despliegue». Las dos secciones siguientes detallan el agente de consulta normativa y el módulo de diagnóstico.
 
-**Revisión contra la guía (medida con script):** 397 palabras; frases de hasta 29 palabras. Sin rótulos internos; las remisiones usan títulos reales de la ponencia.
+**Revisión contra la guía (medida con script):** 429 palabras; frases de hasta 29 palabras. Sin rótulos internos; las remisiones usan títulos reales de la ponencia.
 
 ## 5. Referencias nuevas del bloque
 
