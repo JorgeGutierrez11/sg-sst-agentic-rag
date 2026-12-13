@@ -37,3 +37,19 @@
 | [ ] | deepseek | Qué modelo servía `deepseek-chat` en las fechas de las pruebas (documentación o *changelog* de la API) y fecha de acceso. | [P] |
 | [ ] | [7] Qwen3-Embedding | Que el enlace actual de la ponencia (`https://arXiv.2506.05176`) está mal formado; debe ser `https://arxiv.org/abs/2506.05176`. | Ya está en la ponencia |
 | [ ] | [8] BM25 | Nada nuevo. | Ya está en la ponencia |
+
+## Bloque C — Agente de consulta normativa
+
+| ✔ | Clave | Qué verificar | Estado |
+|---|---|---|---|
+| [ ] | langgraph | URL oficial de la documentación, versión usada (`langgraph==1.0.4`) y fecha de acceso. | [P] |
+| [ ] | zhang2025memory | Volumen, número y lista final de autores en ACM DL (doi 10.1145/3748302). Que el survey describa la memoria por recuperación. | [V] arXiv |
+| [ ] | rackauckas2024 | Que describa la generación de varias consultas fusionadas con RRF (multiconsulta). IJNLC 13(1), 2024. | [V] |
+| [ ] | ma2023 | Páginas 5303–5315 y que trate de la reescritura de la consulta. | [L] |
+| [ ] | alia2026 | URL de la tarjeta del modelo `SINAI/ALIA-MrBERT-es-legal-administrative-reranker` y artículo base de MrBERT (arXiv 2602.21379): autores y título exactos. | [P] |
+| [ ] | gao2023 | Que el survey describa la recuperación de fragmento pequeño a fragmento padre (*small-to-big*). | [P] |
+| [ ] | yan2024 (CRAG) | Si existe versión publicada; que el evaluador de recuperación clasifique la relevancia de los documentos. | [L] |
+| [ ] | madaan2023 | NeurIPS 36 (2023). | [L] |
+| [ ] | joren2025 | ICLR 2025; que proponga evaluar la suficiencia del contexto. | [L] |
+| [ ] | [10] Jagerman | Si hay versión publicada del preprint (arXiv:2305.03653). | Ya está en la ponencia |
+| [ ] | [11] Nogueira | Nada nuevo; es la referencia clásica del reordenamiento con BERT. | Ya está en la ponencia |
