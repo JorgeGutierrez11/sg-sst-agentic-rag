@@ -128,7 +128,7 @@ Detalle en `secciones/00-preparacion.md` §6.
 
 1. **Pregunta de investigación:** no aparece en la ponencia. Propuesta: plantearla en la Introducción, en la frase del aporte, y responderla en las Conclusiones con dos o tres cifras clave. Depende de que se cierren las cifras ARES (punto 2).
 2. **Introducción:** con la nueva sección de fundamentos, el párrafo que cita a Tran [4] y Lewis [5] queda repetido.
-3. **Orden de la Metodología:** mover «Diseño de la evaluación automatizada» después de «Integración y despliegue» (patrón LOD: la validación va después de la arquitectura).
+3. **Orden de la Metodología:** mover «Diseño de la evaluación automatizada» después de «Integración y despliegue» (patrón LOD: la validación va después de la arquitectura). **Revisado 2026-12-13:** el agente de consulta remite a esa sección (conjunto de pruebas y ARES). Si se mueve, la remisión queda hacia adelante; hay que decidirlo junto con el punto 5.
 4. **Libro:** faltan Videsjorden et al. en la lista de referencias y la fecha y los autores de Pabón Trujillo et al. están mal (ver `secciones/A-fundamentos.md` §4).
 
 ## Puntos por aclarar, uno a uno
@@ -180,3 +180,12 @@ Detalle en `secciones/00-preparacion.md` §6.
 2. Como los IC de la ganadora y la segunda se solapan en las cuatro dimensiones, ¿estás de acuerdo en presentar la elección como «mayor promedio más criterio de comportamiento», y no como diferencia estadísticamente significativa?
 3. ¿De dónde sale el AF = 0,8220 de Self-Refine, con su IC `[0.801, 0.8921]`? ¿Lo produjo ARES o se ajustó a mano?
 4. ¿Las advertencias `Mean of empty slice` y de formato de etiquetas `1/0` afectan las predicciones, o son inocuas?
+
+### Comentario para la reunión: explicación de ARES para un lector externo (2026-12-13)
+
+5. **ARES se usa sin explicar.** «Diseño de la evaluación automatizada» define los conjuntos A (40 → 200), B1 y B2 y el juez, pero no dice:
+   - qué mide cada dimensión;
+   - para qué sirve el conjunto A: calibrar al juez con PPI;
+   - qué son los intervalos de confianza.
+
+   Los fundamentos tampoco introducen ARES. **Propuesta:** añadir a esa sección de 2 a 3 frases sobre ARES, de autoría de Nelson y redactadas como comentario. Jorge añade en los fundamentos una sola frase con la cita de ARES (Saad-Falcon et al., 2024).
