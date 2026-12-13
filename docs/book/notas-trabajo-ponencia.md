@@ -1,0 +1,133 @@
+# Notas de trabajo — ponencia NormIA (bloque Jorge)
+
+Registro vivo de decisiones, hechos verificados y pendientes. Las entradas más recientes van al final de cada sección.
+
+## Documentos de trabajo
+
+| Rol | Ruta | Nota |
+|---|---|---|
+| Ponencia vigente (fuente) | `docs/book/NormIA consulta normativa y diagnóstico del SG SST para MiPymes colombianas.docx` | Descargada de OneDrive el 2026-12-13. **No se edita.** |
+| Copia histórica | `docs/book/1. ENTREGABLES TG/NormIA…docx` | Versión del 4 de noviembre; su texto es idéntico al de la vigente. |
+| Diagnóstico | `docs/book/auditoria/diagnostico-ponencia-normia.md` | Hallazgos H-01 a H-21. |
+| Responsabilidades | `docs/book/writing-block.md` | Sección «Jorge»: bloques A–F. |
+| Referencia de estilo | `docs/book/LOD_17julio_final.pdf` | Se toma su lógica, no su extensión. |
+| Propuesta aprobada | `../../EISI_2026-04-09_14-25-36_pg1409.pdf` | Compromisos metodológicos. |
+
+## Decisiones acordadas
+
+- **2026-12-13 — Acceso a OneDrive:** no es posible desde este entorno (403/401, requiere sesión). Se trabaja sobre el `.docx` descargado (opción 2).
+- **2026-12-13 — Citación:** numérica tipo **IEEE** (`[n]` y lista numerada). No se usa APA. *(La configuración APA de Word no tiene fuentes y se ignora.)*
+- **2026-12-13 — Estructura:** se mantiene la estructura actual de la ponencia.
+- **2026-12-13 — Edición:**
+  - los cambios se entregan como **control de cambios de Word**;
+  - se trabaja sobre una copia nueva (`…-jorge-vN.docx`), nunca sobre el original;
+  - la prueba de ida y vuelta (abrir y guardar sin cambios) no altera estilos, tablas, imágenes, encabezados ni pies.
+
+- **2026-12-13 — Alcance de Jorge:**
+  - se trabajan los bloques **A–E**;
+  - el bloque **F (evaluación técnica ARES) no lo hace Jorge**: es tema de Nelson y queda pendiente hasta que A–E estén listos.
+- **2026-12-13 — Criterios rectores:**
+  - **base estructural:** la ponencia de referencia en inglés, LOD-RoadTran18 (`LOD_17julio_final.pdf`);
+  - **frase clave:** «La evaluación de la tesis ahora se enfoca mucho en el documento y la argumentación, dado que la IA hace mucha programación».
+
+- **2026-12-13 — Evidencia del bloque C:** la selección de técnicas se justifica con las Tablas 7–10 del libro.
+  - [V] Coinciden exactamente con `Tecnicas Elegidas.md` de Nelson (commit `b57c354`), así que son trazables.
+  - Advertencias que deben acompañarlas: no se reportan intervalos de confianza; las corridas usaron el corpus de 8 normas; la fidelidad está en su techo (1,0 en casi todas).
+  - **No** se usan la Tabla 6 (calibración) ni la Tabla 17 (antes/después) del libro: siguen en el punto 2, abierto.
+- **2026-12-13 — Terminología (D-01, parcial):**
+  - el componente de **consulta normativa se mantiene como «agente»**; las definiciones del bloque A deben construirse para sostenerlo con rigor;
+  - la denominación del diagnóstico está **por definir**, y es lo siguiente a decidir.
+
+## Metodología de trabajo (propuesta 2026-12-13, pendiente de aprobación)
+
+**Unidad de trabajo:** un bloque (A–E). Cada bloque recorre 5 pasos y no avanza al siguiente sin la revisión de Jorge.
+
+1. **Ficha de sección** (`secciones/<bloque>.md`), con:
+   - el encargo de `writing-block.md`;
+   - el texto actual citado;
+   - los hallazgos H-xx que lo afectan;
+   - la **tesis de la sección** (qué debe quedar defendido);
+   - la estructura según el patrón LOD (concepto → decisión → criterios → evidencia);
+   - la evidencia disponible, marcada [V];
+   - los huecos `[PENDIENTE-Dxx]`;
+   - la extensión objetivo y las figuras o tablas.
+2. **Resolver huecos:** una pregunta a la vez y cada decisión al registro `D-xx` (pregunta, opciones, decisión, fecha).
+   - Referencias solo verificadas (DOI o URL comprobada); nunca inventadas.
+3. **Borrador en `.md`**, con la prueba de la frase clave:
+   - ¿dice por qué?
+   - ¿qué problema resuelve?
+   - ¿con qué fundamento?
+   - ¿cómo aporta al objetivo?
+   - ¿resiste las preguntas del evaluador (§7 de la auditoría)?
+4. **Paso al `.docx`:**
+   - en `entregas/NormIA-ponencia-jorge-vN.docx`, con control de cambios;
+   - en estilos de la plantilla y citas IEEE;
+   - las secciones de Nelson solo con comentarios.
+5. **Verificación:**
+   - coherencia con otros bloques y con el libro;
+   - cifras con fuente;
+   - referencias citadas y listadas;
+   - figuras referenciadas en el texto;
+   - extensión.
+
+   Al terminar se cierra el bloque en el registro.
+
+**Orden:** 0 (preparación) → A → B → C → D → E. A va primero porque fija el vocabulario que usan los demás.
+
+**Paso 0 (preparación):**
+- límite de páginas o palabras de la plantilla;
+- presupuesto de palabras por bloque (regla del 80/20);
+- inventario de referencias existentes y faltantes;
+- herramienta y responsable de las figuras;
+- regla de numeración IEEE al integrar con Nelson.
+
+**Ajustes de Jorge (2026-12-13):**
+- **Versionado en git:** el trabajo se versiona en la rama `docs/ponencia-jorge`, creada desde `dev`.
+  - Cada paso relevante (ficha, borrador, entrega) es un commit.
+  - El push requiere la autorización explícita de Jorge.
+- **Referencias, en este orden:**
+  1. primero, las ya usadas en el libro;
+  2. si no sirven para lo requerido, búsqueda profunda en internet de fuentes verificables (DOI o URL comprobada);
+  3. o bien, frases clave para que Jorge las busque.
+
+  Nunca se inventa una referencia.
+
+**Representación en el documento:**
+- todo cambio va como control de cambios;
+- todo pendiente, como comentario de Word `[PENDIENTE-Dxx]` (nunca como texto suelto dentro del cuerpo);
+- las referencias nuevas se numeran por orden de aparición y se renumeran una sola vez, al integrar.
+
+## Hechos verificados clave (detalle en la auditoría)
+
+- Las cifras ARES de la ponencia no son trazables a los archivos de resultados.
+  - Calibración registrada: 0,62 / 0,62 / 0,20. El libro dice 0,94 / 0,95 / 0,96.
+  - Los archivos `b*_antes` contienen los valores que la ponencia presenta como «Después».
+  - La fidelidad estimada es mayor que 1 y se reporta como 100 %.
+  - Evidencia: commit `b57c354`.
+- El corpus evaluado tenía 8 normas (99 fragmentos padre / 313 hijos). La ponencia reporta 161 / 541. El corpus actual tiene 231 / 572.
+- El componente de consulta es un flujo lineal en LangGraph con una sola bifurcación (comprueba si quedan documentos).
+- El diagnóstico es un motor de reglas; el LLM solo interpreta respuestas abiertas como sí/no y redacta las brechas. No usa RAG.
+
+## Puntos por aclarar, uno a uno
+
+1. [x] Acceso al documento vigente.
+2. [ ] Trazabilidad de las cifras ARES (H-01). **ABIERTO, se trabajará más adelante.**
+   - Los datos de calibración y ARES los tiene Nelson (equipo `/home/pavlov`).
+   - [V] Las cifras de la ponencia contradicen los propios commits de Nelson en `origin/ARES` (`4e33eaa`, `d052744`, `2ce6d27`, `b57c354`).
+   - Hay que aclarar de qué archivo sale cada cifra de la Tabla 4 (ponencia) y de la Tabla 6 (libro), y si existen corridas no subidas.
+   - Mientras tanto, la sección F queda en pausa y no se redactan cifras de ARES. Se avanza en A–E.
+3. [ ] Versión del corpus y del sistema usada con las empresas y con el experto (H-02). **Casi cerrado.**
+   - Jorge confirma (13-dic) que todas las pruebas con empresas y con el experto usaron la versión desplegada en el VPS, con el corpus actualizado.
+   - [V] En producción hubo dos corpus de 12 normas: `8c67da3` (24-oct 22:38; 161/541, con el error de negrita-cursiva) y `4c579b2` (25-oct 20:25; 231/572, actual).
+   - Falta la fecha de las sesiones para saber cuál de los dos corpus se usó; de eso dependen las cifras de la Tabla 1. La certificación de las empresas no tiene fecha.
+   - Las corridas ARES (19-oct) usaron el corpus de 8 normas. Se suma al punto 2, que sigue abierto.
+4. [ ] Terminología «agente» / «módulo basado en reglas» (H-03): decisión con los directores.
+5. [ ] ¿Las etapas experimentales fueron acumulativas o aisladas? (H-04)
+6. [ ] ¿Quién construyó y anotó el Conjunto A? (H-05)
+7. [ ] Razones de cada desviación frente a la EISI (H-06).
+
+## Registro
+
+- **2026-12-12:** diagnóstico completo entregado en `auditoria/`.
+- **2026-12-13:** se resolvió el acceso (punto 1) y se acordaron la citación IEEE y el control de cambios.
+- **2026-12-13:** el punto 2 (datos y resultados ARES) queda abierto para más adelante; no se da por válido. Se continúa con el punto 3.
