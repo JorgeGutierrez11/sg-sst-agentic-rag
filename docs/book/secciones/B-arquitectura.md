@@ -50,7 +50,7 @@ Cuatro capas horizontales, de abajo arriba, con flechas de datos:
 3. **Servicios:** agente de consulta normativa | módulo de diagnóstico | LLM externo (DeepSeek), como caja lateral que usan ambos.
 4. **Aplicación:** API REST única → interfaz web; el informe PDF sale del módulo de diagnóstico.
 
-Una nota en la figura indicará que el estado de las conversaciones y de las sesiones está en memoria. No lleva nombres de archivos, solo componentes. **Dibujada:** `figuras/fig1-arquitectura-general.svg` (y `.png` de respaldo). Comprobación en ambos sentidos: cada capa A–D tiene su párrafo y cada elemento del texto aparece en la figura.
+Una nota en la figura indicará que el estado de las conversaciones y de las sesiones está en memoria. No lleva nombres de archivos, solo componentes. **Dibujada:** `figuras/fig1-arquitectura-general.svg` (y `.png` de respaldo), generada con `figuras/fig1_arquitectura.py`, con iconos de línea al estilo de las figuras originales y un color por capa. Comprobación en ambos sentidos: cada capa A–D tiene su párrafo y cada elemento del texto aparece en la figura.
 
 ## 4. Borrador v1
 
