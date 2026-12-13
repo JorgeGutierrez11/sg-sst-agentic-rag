@@ -16,3 +16,13 @@ Las referencias 1–14 son las de la ponencia original. Las nuevas se numeran a 
 | 21 | pabon2025 | A |
 | 22 | chroma | B |
 | 23 | deepseek | B |
+| 24 | langgraph | C |
+| 25 | zhang2025memory | C |
+| 26 | rackauckas2024 | C |
+| 27 | ma2023 | C |
+| 28 | alia2026 | C |
+| 29 | yan2024 | C |
+| 30 | madaan2023 | C |
+| 31 | joren2025 | C |
+
+Formato: las referencias originales usan «n.º» para el número de la revista; las nuevas siguen esa convención.
