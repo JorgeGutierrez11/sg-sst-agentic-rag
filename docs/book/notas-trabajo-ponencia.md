@@ -208,3 +208,4 @@ Detalle en `secciones/00-preparacion.md` §6.
    c. ¿Qué es `conjunto_b_optim.json` y por qué B1 y B2 no lo usan?
    d. Una AF mayor que 1 sugiere un problema de etiquetas en la calibración. ¿Se puede volver a ejecutar ARES con las etiquetas `[[Yes]]/[[No]]`?
 - **2026-12-13:** bloque D: brief y borrador v1 en `secciones/D-modulo-diagnostico.md`. El resumen ejecutivo existe, pero no prioriza las brechas: desviación parcial frente a la EISI, declarada.
+- **2026-12-13:** bloque D validado por Jorge; Figura 3 dibujada (`figuras/fig3-modulo-diagnostico.svg`).

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" font-family="Arial, Liberation Sans, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A5568"/></marker></defs>
+<rect width="1200" height="410" fill="#FFFFFF"/>
+<rect x="10" y="18" width="510" height="182" rx="12" fill="#F3F7FF" stroke="#C9DAF8" stroke-width="1.2"/>
+<circle cx="14" cy="22" r="13" fill="#1D4ED8"/>
+<text x="14" y="27" font-size="14" font-weight="bold" fill="#FFF" text-anchor="middle">1</text>
+<rect x="545" y="18" width="295" height="114" rx="12" fill="#F3F7FF" stroke="#C9DAF8" stroke-width="1.2"/>
+<circle cx="549" cy="22" r="13" fill="#1D4ED8"/>
+<text x="549" y="27" font-size="14" font-weight="bold" fill="#FFF" text-anchor="middle">2</text>
+<rect x="865" y="18" width="325" height="114" rx="12" fill="#F3F7FF" stroke="#C9DAF8" stroke-width="1.2"/>
+<circle cx="869" cy="22" r="13" fill="#1D4ED8"/>
+<text x="869" y="27" font-size="14" font-weight="bold" fill="#FFF" text-anchor="middle">3</text>
+<rect x="24" y="33" width="150" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="22" y="30" width="150" height="90" rx="9" fill="#EEF0F3" stroke="#5A6270" stroke-width="1.7"/>
+<g transform="translate(34,60.0) scale(1.2500)" fill="none" stroke="#5A6270" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></g>
+<text x="74" y="70.0" font-size="15.5" font-weight="bold" fill="#1A202C">Perfil de</text>
+<text x="74" y="89.0" font-size="15.5" font-weight="bold" fill="#1A202C">la empresa</text>
+<path d="M237,33 L287,75 L237,117 L187,75 z" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.7"/>
+<text x="237" y="80" font-size="13" font-weight="bold" fill="#1A202C" text-anchor="middle">¿Riesgo I?</text>
+<path d="M172,75 L187,75" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<path d="M287,75 L325,75" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<text x="297" y="67" font-size="12.5" font-weight="bold" fill="#2F855A">Sí</text>
+<rect x="327" y="33" width="185" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="325" y="30" width="185" height="90" rx="9" fill="#FFF1D6" stroke="#B7791F" stroke-width="1.7"/>
+<g transform="translate(337,60.0) scale(1.2500)" fill="none" stroke="#B7791F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17M11 6h10M11 12h10M11 18h10"/></g>
+<text x="377" y="62.5" font-size="15.5" font-weight="bold" fill="#1A202C">Catálogo</text>
+<text x="377" y="81.5" font-size="12.5" fill="#2D3748">por trabajadores:</text>
+<text x="377" y="98.5" font-size="12.5" fill="#2D3748">1–10 · 11–50 · > 50</text>
+<path d="M237,117 L237,150" fill="none" stroke="#C05621" stroke-dasharray="6 4" stroke-width="1.7" marker-end="url(#ah)"/>
+<text x="245" y="140" font-size="12.5" font-weight="bold" fill="#C05621">No</text>
+<rect x="172" y="150" width="130" height="36" rx="8" fill="#FFF3EC" stroke="#C05621" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="237" y="173" font-size="12.5" font-weight="bold" fill="#C05621" text-anchor="middle">Fuera de alcance</text>
+<path d="M510,75 L560,75" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<rect x="562" y="33" width="265" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="560" y="30" width="265" height="90" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
+<g transform="translate(572,60.0) scale(1.2500)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="18" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M9 14l2 2 4-4"/></g>
+<text x="612" y="62.5" font-size="15.5" font-weight="bold" fill="#1A202C">Cuestionario</text>
+<text x="612" y="81.5" font-size="12.5" fill="#2D3748">por requisito; preguntas</text>
+<text x="612" y="98.5" font-size="12.5" fill="#2D3748">activadas por dependencias</text>
+<path d="M825,75 L880,75" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<rect x="882" y="33" width="300" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="880" y="30" width="300" height="90" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
+<g transform="translate(892,60.0) scale(1.2500)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></g>
+<text x="932" y="62.5" font-size="15.5" font-weight="bold" fill="#1A202C">Interpretación</text>
+<text x="932" y="81.5" font-size="12.5" fill="#2D3748">reglas primero; LLM solo</text>
+<text x="932" y="98.5" font-size="12.5" fill="#2D3748">si la respuesta es ambigua</text>
+<rect x="1134" y="21" width="38" height="18" rx="9" fill="#F1E8FB" stroke="#6B46C1" stroke-width="1.3"/>
+<text x="1153" y="34" font-size="10.5" font-weight="bold" fill="#6B46C1" text-anchor="middle">LLM</text>
+<rect x="865" y="238" width="325" height="114" rx="12" fill="#F3F7FF" stroke="#C9DAF8" stroke-width="1.2"/>
+<circle cx="869" cy="242" r="13" fill="#1D4ED8"/>
+<text x="869" y="247" font-size="14" font-weight="bold" fill="#FFF" text-anchor="middle">4</text>
+<rect x="125" y="238" width="715" height="114" rx="12" fill="#F3F7FF" stroke="#C9DAF8" stroke-width="1.2"/>
+<circle cx="129" cy="242" r="13" fill="#1D4ED8"/>
+<text x="129" y="247" font-size="14" font-weight="bold" fill="#FFF" text-anchor="middle">5</text>
+<path d="M1030,120 L1030,250" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<rect x="882" y="253" width="300" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="880" y="250" width="300" height="90" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
+<g transform="translate(892,280.0) scale(1.2500)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 21h12M4 7h16"/><path d="M7 7l-3.5 7h7zM17 7l-3.5 7h7z"/></g>
+<text x="932" y="282.5" font-size="15.5" font-weight="bold" fill="#1A202C">Evaluación por reglas</text>
+<text x="932" y="301.5" font-size="12.5" fill="#2D3748">cumple · no cumple ·</text>
+<text x="932" y="318.5" font-size="12.5" fill="#2D3748">insuficiente · no aplica</text>
+<path d="M930,250 L930,205 L692,205 L692,120" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<text x="811" y="222" font-size="12" font-style="italic" fill="#4A5568" text-anchor="middle">siguiente requisito</text>
+<path d="M880,295 L810,295" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<text x="845" y="318" font-size="11.5" font-style="italic" fill="#4A5568" text-anchor="middle">al completar</text>
+<rect x="592" y="253" width="220" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="590" y="250" width="220" height="90" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
+<g transform="translate(602,280.0) scale(1.2500)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M10 3v18"/></g>
+<text x="642" y="281.5" font-size="15.5" font-weight="bold" fill="#1A202C">Puntaje y</text>
+<text x="642" y="300.5" font-size="15.5" font-weight="bold" fill="#1A202C">valoración</text>
+<text x="642" y="319.5" font-size="12.5" fill="#2D3748">tabla art. 27 → art. 28</text>
+<path d="M590,295 L550,295" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<rect x="332" y="253" width="220" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="330" y="250" width="220" height="90" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
+<g transform="translate(342,280.0) scale(1.2500)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></g>
+<text x="382" y="282.5" font-size="15.5" font-weight="bold" fill="#1A202C">Brechas</text>
+<text x="382" y="301.5" font-size="12.5" fill="#2D3748">explicación y</text>
+<text x="382" y="318.5" font-size="12.5" fill="#2D3748">acción orientativa</text>
+<rect x="504" y="241" width="38" height="18" rx="9" fill="#F1E8FB" stroke="#6B46C1" stroke-width="1.3"/>
+<text x="523" y="254" font-size="10.5" font-weight="bold" fill="#6B46C1" text-anchor="middle">LLM</text>
+<path d="M330,295 L290,295" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<rect x="142" y="253" width="150" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="140" y="250" width="150" height="90" rx="9" fill="#E6F6EC" stroke="#2F855A" stroke-width="1.7"/>
+<g transform="translate(152,280.0) scale(1.2500)" fill="none" stroke="#2F855A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></g>
+<text x="192" y="290.0" font-size="15.5" font-weight="bold" fill="#1A202C">Informe</text>
+<text x="192" y="309.0" font-size="15.5" font-weight="bold" fill="#1A202C">PDF</text>
+<rect x="20" y="378" width="38" height="18" rx="9" fill="#F1E8FB" stroke="#6B46C1" stroke-width="1.3"/>
+<text x="39" y="391" font-size="10.5" font-weight="bold" fill="#6B46C1" text-anchor="middle">LLM</text>
+<text x="66" y="391" font-size="12.5" fill="#2D3748">paso que usa el modelo de lenguaje</text>
+<rect x="330" y="379" width="34" height="16" rx="4" fill="#FFF1D6" stroke="#B7791F" stroke-width="1.3"/>
+<text x="372" y="391" font-size="12.5" fill="#2D3748">dato almacenado (JSON)</text>
+<path d="M560,387 L600,387" stroke="#C05621" stroke-dasharray="6 4" stroke-width="1.7"/>
+<text x="608" y="391" font-size="12.5" fill="#2D3748">empresa fuera del alcance: no se diagnostica</text>
+</svg>

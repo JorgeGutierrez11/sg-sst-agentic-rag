@@ -24,7 +24,7 @@
 
 **Dato de la ponencia actual verificado:** el tratamiento de «información insuficiente» como cero en la columna «No cumple» es correcto (`art27_scoring_matrix.py:373-385`).
 
-## 3. Figura 3 (especificación; se dibuja tras validar el texto)
+## 3. Figura 3 (dibujada con `figuras/fig3_modulo_diagnostico.py`, 2026-12-13)
 
 Estilo de las Figuras 1 y 2: marcadores ①–⑤, chip «LLM» y datos almacenados en ocre.
 - **① Perfil y catálogo:** «Perfil de la empresa» → rombo «¿riesgo I?», con la rama No en discontinua, «fuera de alcance» → «Catálogo según trabajadores» con el subtítulo «1–10 · 11–50 · > 50».
