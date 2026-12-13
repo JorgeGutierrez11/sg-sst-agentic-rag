@@ -144,18 +144,14 @@ box(290, 300, 290, 80, "own", "refresh", ["GitHub Actions"], ["pruebas → image
 box(615, 300, 225, 80, "store", "layers", ["GHCR"], ["imagen por commit", "(etiqueta sha)"])
 line("M255,340 L290,340")
 line("M580,340 L615,340")
-line("M727,300 L727,250", dashed=True)
-note(745, 268, "despliegue manual: fijar versión, pull y up", anchor="start")
-note(870, 345, "la VPS no se actualiza sola:", anchor="start")
-note(870, 362, "cada versión se instala a mano", anchor="start")
+line("M727,300 L727,250")
+note(745, 268, "despliegue de la versión publicada", anchor="start")
 
 # Legend.
 out.append('<rect x="20" y="420" width="34" height="16" rx="4" fill="#F1E8FB" stroke="#6B46C1" stroke-width="1.3" stroke-dasharray="5 3"/>')
 out.append('<text x="62" y="432" font-size="12.5" fill="#2D3748">servicio externo</text>')
 out.append('<rect x="210" y="420" width="34" height="16" rx="4" fill="#FFF1D6" stroke="#B7791F" stroke-width="1.3"/>')
 out.append('<text x="252" y="432" font-size="12.5" fill="#2D3748">datos o imágenes almacenadas</text>')
-out.append('<path d="M480,428 L520,428" stroke="#C05621" stroke-dasharray="6 4" stroke-width="1.7"/>')
-out.append('<text x="528" y="432" font-size="12.5" fill="#2D3748">paso manual</text>')
 
 out.append("</svg>")
 OUT.write_text("\n".join(out), encoding="utf-8")

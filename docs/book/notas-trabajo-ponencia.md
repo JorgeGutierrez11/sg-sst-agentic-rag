@@ -210,4 +210,4 @@ Detalle en `secciones/00-preparacion.md` §6.
 - **2026-12-13:** bloque D: brief y borrador v1 en `secciones/D-modulo-diagnostico.md`. El resumen ejecutivo existe, pero no prioriza las brechas: desviación parcial frente a la EISI, declarada.
 - **2026-12-13:** bloque D validado por Jorge; Figura 3 dibujada (`figuras/fig3-modulo-diagnostico.svg`).
 - **2026-12-13:** bloque E: brief y borrador v1 en `secciones/E-integracion-despliegue.md`. Sin figura nueva. Corrige la comunicación navegador → frontend → API.
-- **2026-12-13:** Figura 4 de despliegue (`figuras/fig4-despliegue.svg`) a petición de Jorge. Corrige en el libro, Figura 11, el «despliegue automático» (no existe) y «tipos y lint» (solo en el frontend). **Comentario para la reunión:** corregir la Figura 11 del libro.
+- **2026-12-13:** Figura 4 de despliegue (`figuras/fig4-despliegue.svg`) a petición de Jorge. Corrige en el libro, Figura 11, «tipos y lint» (solo en el frontend). El despliegue continuo está pendiente de implementar (según Jorge, pronto). Mientras no exista, la ponencia no dice cómo se actualiza el servidor. **Recordatorio:** al implementarlo, añadir «automático» al bloque E y a la Figura 4.
