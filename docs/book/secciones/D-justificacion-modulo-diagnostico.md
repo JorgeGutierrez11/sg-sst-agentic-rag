@@ -1,7 +1,7 @@
 # Bloque D — Justificación: por qué el diagnóstico es un módulo y no un agente
 
 **Estado:** brief, 2026-12-13. Cierra D-01: «agente de consulta» + «módulo de diagnóstico».
-**Convención:** [V] = verificado en código, git o documento fuente; [I] = interpretación argumentada; [P] = pendiente de confirmar.
+**Convención:** [V] = verificado en código, git o documento fuente; [I] = interpretación argumentada; [T] = testimonio del autor; [P] = pendiente de confirmar.
 
 ## 1. Lo que prometía la propuesta (EISI) [V]
 
@@ -51,7 +51,10 @@ La justificación necesita un criterio explícito. Además, ese criterio **no pu
    - fijó un orden en el que el paso 5 («Integrar el RAG únicamente como evidencia y explicación») y el paso 6 («Construir la orquestación LangGraph») venían después del motor y nunca se implementaron.
 
    La decisión de usar solo la autodeclaración de la empresa como evidencia es anterior (memoria del proyecto, 2026-09-07).
-7. **Alcance y limitaciones del proyecto [P].** El texto aportado por Jorge (2026-12-13) dice que el proceso real de diagnóstico no se podía optimizar con autonomía agéntica dentro del alcance del proyecto. El punto 6 ya fecha el diseño determinista. Falta saber **por qué no se implementaron los pasos 5 y 6** (tiempo, prioridad, recomendación del director). Eso alimenta el punto 7 del checklist (desviaciones frente a la EISI).
+7. **Motivos de no implementar el RAG ni la orquestación LangGraph [T: testimonio de Jorge, 2026-12-13].**
+   1. **Latencia:** la recuperación añadiría tiempo a cada paso de un cuestionario interactivo. Es un motivo de diseño; no hay medición en este proyecto, así que en la ponencia no se acompaña de cifras.
+   2. **Redundancia:** las reglas y la clasificación de cada empresa ya están definidas en el catálogo. Un RAG recuperaría siempre el mismo documento para el mismo requisito, sin aportar información nueva (coincide con la §4.4).
+   3. **Salidas predefinidas:** como las respuestas posibles y las salidas ya están definidas, no hace falta que el sistema decida su propio flujo. Por eso tampoco se necesitó la orquestación agéntica (el paso 6 del diseño de septiembre).
 
 ## 5. Coherencia con el «agente de consulta» (riesgo H-03)
 
@@ -72,7 +75,7 @@ Con la definición estricta de Anthropic, la consulta también es un flujo prede
 | EISI | Implementado | Estado |
 |---|---|---|
 | Agente conversacional | Módulo con formulario guiado y retroalimentación final | Desviación justificada (§4) |
-| Contraste de cada punto con RAG | Sin RAG; el catálogo codifica los requisitos y sus fuentes | Desviación justificada (§4.4, §4.6) [P: motivo de no implementar el paso 5] |
+| Contraste de cada punto con RAG | Sin RAG; el catálogo codifica los requisitos y sus fuentes | Desviación justificada (§4.4, §4.6, §4.7) |
 | Reporte por requisito y resumen ejecutivo | Reporte orientativo, matriz del art. 27 y análisis de brechas | [P] Verificar en el bloque D que exista el resumen ejecutivo |
 
 ## 7. Borrador de párrafo para la ponencia (~120 palabras, sujeto al presupuesto del bloque D)

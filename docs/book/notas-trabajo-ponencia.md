@@ -133,7 +133,7 @@ Detalle en `secciones/00-preparacion.md` §6.
    - [V] En producción hubo dos corpus de 12 normas: `8c67da3` (24-oct 22:38; 161/541, con el error de negrita-cursiva) y `4c579b2` (25-oct 20:25; 231/572, actual).
    - Falta la fecha de las sesiones para saber cuál de los dos corpus se usó; de eso dependen las cifras de la Tabla 1. La certificación de las empresas no tiene fecha.
    - Las corridas ARES (19-oct) usaron el corpus de 8 normas. Se suma al punto 2, que sigue abierto.
-4. [x] Terminología (H-03): **cerrado el 2026-12-13.** Se usa «agente de consulta normativa» + «módulo de diagnóstico». Justificación en `secciones/D-justificacion-modulo-diagnostico.md`. Pendiente [P]: cuándo y por qué se descartó el RAG del diagnóstico (alimenta el punto 7).
+4. [x] Terminología (H-03): **cerrado el 2026-12-13.** Se usa «agente de consulta normativa» + «módulo de diagnóstico». Justificación en `secciones/D-justificacion-modulo-diagnostico.md`. Motivos del descarte del RAG registrados (§4.7: latencia, redundancia, salidas predefinidas).
 5. [ ] ¿Las etapas experimentales fueron acumulativas o aisladas? (H-04)
 6. [ ] ¿Quién construyó y anotó el Conjunto A? (H-05)
 7. [ ] Razones de cada desviación frente a la EISI (H-06).
@@ -146,3 +146,4 @@ Detalle en `secciones/00-preparacion.md` §6.
 - **2026-12-13:** paso 0 cerrado (D-02 a D-05). Siguiente: bloque A (fundamentos).
 - **2026-12-13:** D-01 cerrada: «módulo de diagnóstico». Se redactó el brief de justificación con evidencia del código y 4 referencias externas verificadas.
 - **2026-12-13:** analizada a fondo la ponencia de referencia (LOD); se fijó la guía de redacción (estructura, frases, citas, antirredundancia, antivoz de IA, glosario).
+- **2026-12-13:** Jorge explicó por qué no se usó RAG en el diagnóstico; queda en la §4.7 del brief del bloque D.
