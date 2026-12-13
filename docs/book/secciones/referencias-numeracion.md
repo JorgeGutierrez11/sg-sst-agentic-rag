@@ -14,3 +14,5 @@ Las referencias 1–14 son las de la ponencia original. Las nuevas se numeran a 
 | 19 | videsjorden2025 | A |
 | 20 | magesh2025 | A |
 | 21 | pabon2025 | A |
+| 22 | chroma | B |
+| 23 | deepseek | B |
