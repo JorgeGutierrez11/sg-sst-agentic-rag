@@ -108,6 +108,10 @@ Registro vivo de decisiones, hechos verificados y pendientes. Las entradas más 
 - El componente de consulta es un flujo lineal en LangGraph con una sola bifurcación (comprueba si quedan documentos).
 - El diagnóstico es un motor de reglas; el LLM solo interpreta respuestas abiertas como sí/no y redacta las brechas. No usa RAG.
 
+## Decisiones abiertas del paso 0
+
+Ver `secciones/00-preparacion.md` §6: D-02 (extensión), D-03 (figuras), D-04 (presupuesto de palabras).
+
 ## Puntos por aclarar, uno a uno
 
 1. [x] Acceso al documento vigente.
