@@ -40,7 +40,7 @@ Estilo de las Figuras 1 y 2: marcadores ①–⑤, chip «LLM» y datos almacena
 
 > **Módulo de diagnóstico de cumplimiento**
 >
-> El módulo de diagnóstico estima el nivel de cumplimiento de los Estándares Mínimos del SG-SST a partir de lo que la empresa declara en un cuestionario guiado. A diferencia del agente de consulta, sus decisiones las toman reglas definidas en catálogos elaborados a partir de la Resolución 0312 de 2019 [2]. La Figura 3 resume su flujo en cinco pasos.
+> El módulo de diagnóstico es el segundo componente de la capa de servicios (Figura 1, C). Estima el nivel de cumplimiento de los Estándares Mínimos del SG-SST a partir de lo que la empresa declara en un cuestionario guiado. A diferencia del agente de consulta, sus decisiones las toman reglas definidas en catálogos elaborados a partir de la Resolución 0312 de 2019 [2]. La Figura 3 resume su flujo en cinco pasos.
 >
 > En el perfil y la selección del catálogo (Figura 3, ①), el módulo verifica que la empresa sea de riesgo I y elige el catálogo según su número de trabajadores. Cada catálogo reúne los estándares que la norma exige a ese tamaño de empresa. Son 7 para empresas de 1 a 10 trabajadores, 21 para las de 11 a 50 y 60 para las de más de 50. Cada estándar incluye su criterio oficial, su modo de verificación, su fuente normativa y las preguntas que lo evalúan.
 >

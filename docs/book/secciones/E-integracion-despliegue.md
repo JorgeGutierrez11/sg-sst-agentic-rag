@@ -33,7 +33,7 @@
 
 > **Integración y despliegue**
 >
-> La interfaz web (Figura 4, ①) se desarrolló con Next.js, React, TypeScript y Tailwind CSS e incluye vistas para computadores y dispositivos móviles. El navegador solo se comunica con la interfaz, que reenvía las solicitudes de consulta y diagnóstico a la API por una red interna. Así, la API no queda expuesta directamente a internet.
+> La Figura 4 muestra cómo se integraron y desplegaron los componentes de la capa de aplicación (Figura 1, D). La interfaz web (Figura 4, ①) se desarrolló con Next.js, React, TypeScript y Tailwind CSS e incluye vistas para computadores y dispositivos móviles. El navegador solo se comunica con la interfaz, que reenvía las solicitudes de consulta y diagnóstico a la API por una red interna. Así, la API no queda expuesta directamente a internet.
 >
 > El backend, la interfaz y un túnel de Cloudflare (Figura 4, ②) se empaquetaron como contenedores Docker y se orquestaron con Docker Compose. El servidor es un servidor privado virtual Linux de 2 vCPU, 8 GB de RAM y 100 GB de almacenamiento. El túnel es el único punto de entrada y provee el acceso HTTPS, de modo que el servidor no abre puertos públicos. Los índices y el corpus procesado se montan en modo de solo lectura, y la generación usa la API de DeepSeek. Cada contenedor tiene un límite de memoria, y el túnel solo arranca cuando el backend y la interfaz superan su verificación de salud.
 >
