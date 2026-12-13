@@ -6,7 +6,11 @@
 ## 1. Función y reparto
 
 - **Función:** describir cómo se integran y despliegan los componentes. Responde a una pregunta del lector externo: ¿el prototipo funciona como servicio real y en qué condiciones?
-- **Sin figura nueva:** la Figura 1 ya muestra las capas. Así se respeta el límite de páginas (D-02).
+- **Figura 4 (2026-12-13, a petición de Jorge):** `figuras/fig4-despliegue.svg` combina en una sola figura las Figuras 10 y 11 del libro, con el estilo de las demás. Corrige dos errores de la Figura 11 del libro:
+  - **«despliegue automático» al VPS:** no existe; ningún repositorio tiene un workflow de despliegue y la actualización es manual (`deployment.md:175`);
+  - **«pruebas unitarias, tipos y lint»:** solo aplica al frontend; el backend tiene pruebas unitarias y `compileall`.
+
+  Usa iconos genéricos en lugar de logotipos. La figura de encuestas de Nelson pasa a ser la Figura 5.
 - **Una sola casa por dato (guía §4):** la API única, sus dos funciones y el estado en memoria ya están en el bloque B. Este bloque no los repite; solo describe la integración web, los contenedores, la exposición, la integración continua y los recursos.
 - **Resultados:** la subsección «Integración del sistema y aplicabilidad de requisitos» se conserva con un cambio de terminología (§4).
 
@@ -29,13 +33,13 @@
 
 > **Integración y despliegue**
 >
-> La interfaz web se desarrolló con Next.js, React, TypeScript y Tailwind CSS e incluye vistas para computadores y dispositivos móviles. El navegador solo se comunica con la interfaz, que reenvía las solicitudes de consulta y diagnóstico a la API por una red interna. Así, la API no queda expuesta directamente a internet.
+> La interfaz web (Figura 4, ①) se desarrolló con Next.js, React, TypeScript y Tailwind CSS e incluye vistas para computadores y dispositivos móviles. El navegador solo se comunica con la interfaz, que reenvía las solicitudes de consulta y diagnóstico a la API por una red interna. Así, la API no queda expuesta directamente a internet.
 >
-> El backend, la interfaz y un túnel de Cloudflare se empaquetaron como contenedores Docker y se orquestaron con Docker Compose. El servidor es un servidor privado virtual Linux de 2 vCPU, 8 GB de RAM y 100 GB de almacenamiento. El túnel es el único punto de entrada y provee el acceso HTTPS, de modo que el servidor no abre puertos públicos. Los índices y el corpus procesado se montan en modo de solo lectura, y la generación usa la API de DeepSeek. Cada contenedor tiene un límite de memoria, y el túnel solo arranca cuando el backend y la interfaz superan su verificación de salud.
+> El backend, la interfaz y un túnel de Cloudflare (Figura 4, ②) se empaquetaron como contenedores Docker y se orquestaron con Docker Compose. El servidor es un servidor privado virtual Linux de 2 vCPU, 8 GB de RAM y 100 GB de almacenamiento. El túnel es el único punto de entrada y provee el acceso HTTPS, de modo que el servidor no abre puertos públicos. Los índices y el corpus procesado se montan en modo de solo lectura, y la generación usa la API de DeepSeek. Cada contenedor tiene un límite de memoria, y el túnel solo arranca cuando el backend y la interfaz superan su verificación de salud.
 >
-> Con GitHub Actions se ejecutan las pruebas automáticas en cada cambio sobre las ramas principales. Además, cada imagen se construye y se prueba contra sus endpoints antes de publicarse en GitHub Container Registry. Cada imagen publicada se identifica con el commit que la originó, lo que permite desplegar una versión concreta o volver a una anterior.
+> En la entrega (Figura 4, ③), con GitHub Actions se ejecutan las pruebas automáticas en cada cambio sobre las ramas principales. Además, cada imagen se construye y se prueba contra sus endpoints antes de publicarse en GitHub Container Registry. Cada imagen publicada se identifica con el commit que la originó, lo que permite desplegar una versión concreta o volver a una anterior. La actualización del servidor se realiza de forma manual.
 
-**Medición (script):** 214 palabras; frase máxima de 23. La ponencia actual dedica ~120 palabras.
+**Medición (script):** 235 palabras; frase máxima de 23. La ponencia actual dedica ~120 palabras.
 
 ## 4. Resultados — cambio mínimo en «Integración del sistema y aplicabilidad de requisitos»
 
