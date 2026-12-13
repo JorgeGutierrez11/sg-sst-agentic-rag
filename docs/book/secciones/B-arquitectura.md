@@ -10,6 +10,10 @@
 - **Comentario para la reunión:** proponer mover «Diseño de la evaluación automatizada» después de «Integración y despliegue». En LOD la validación va después de la arquitectura, y hoy esa subsección corta la descripción del sistema.
 - **Presupuesto:** ~450 palabras (D-04).
 
+## 1b. Representación de figuras
+
+Se aplica la regla de la guía §9. En este bloque, la Figura 1 (arquitectura general) tiene las capas rotuladas con letras A–D, y cada párrafo del texto corresponde a una capa, en el mismo orden.
+
 ### Reparto con los otros bloques (antirredundancia, guía §4)
 
 | Tema | Va en B | Va en otro bloque |
@@ -27,7 +31,7 @@
 | Índice vectorial | ChromaDB, colección `sg_sst_base_rag`, *embeddings* Qwen3-Embedding-0.6B. Indexa fragmentos hijo y documentos de tabla. |
 | Índice léxico | BM25 (`bm25s==0.3.11`) sobre las mismas entradas |
 | Fragmentos padre | `data/processed/chunks/parents.jsonl`, usados para expandir el contexto |
-| Catálogos de requisitos | `agents/diagnostico_cumplimiento/catalog/data/`. Son **4 catálogos**: 1–10 general, 1–10 agropecuaria, 11–50 y 51 o más. La ponencia dice «tres»; revisar en el bloque D. |
+| Catálogos de requisitos | `agents/diagnostico_cumplimiento/catalog/data/`. La API usa **3 catálogos**: 1–10, 11–50 y 51 o más. Hay un cuarto (1–10 agropecuaria), pero la API nunca lo selecciona: `api/service.py:77` y `:536` fijan `is_agricultural_production_unit=False`. Por decisión de Jorge no se menciona; la ponencia acierta al decir «tres». |
 | Tabla de valores del art. 27 | `reporting/data/res0312_art27_scoring_table.json` |
 | Estado conversacional | `InMemorySaver` (hilo) e `InMemoryStore` con índice de 1024 dimensiones y *embeddings* Qwen (memoria de largo plazo). Vive **en la memoria del proceso** (`langchain_rag/main.py:222-285`). |
 | Sesiones de diagnóstico | Diccionario en memoria del servicio (`api/service.py:116`) |

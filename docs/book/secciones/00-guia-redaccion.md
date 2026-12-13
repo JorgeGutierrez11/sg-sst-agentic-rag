@@ -153,3 +153,42 @@ La regla de la §5 se aplica también a lo que se imite de la referencia.
 8. ¿Los términos coinciden con el glosario (§7)?
 8b. ¿Un lector que no conoce el proyecto entiende cada frase sin consultar nada más (§3.1)?
 9. ¿El bloque cabe en su presupuesto de palabras? Si no, se deja un comentario de reducción (D-02).
+
+## 9. Figuras y su relación con el texto (decidido el 2026-12-13)
+
+**Principio (tomado de LOD §5.2):** la figura y el texto se corresponden paso a paso. LOD rotula «Step 1/2/3» en la Fig. 2 y el texto tiene un párrafo por paso con el mismo rótulo. Aquí cada figura lleva **marcadores numerados** y cada párrafo dice qué marcadores explica.
+
+### Plan de figuras
+
+| Figura | Bloque | Contenido | Marcadores |
+|---|---|---|---|
+| 1. Arquitectura general | B | 4 capas y sus componentes | Capas A–D |
+| 2. Flujo del agente de consulta normativa | C | Rediseño de la Fig. 1 actual, a partir de los nodos reales de `graph.py` | Etapas ①–⑥ (ver abajo) |
+| 3. Flujo del módulo de diagnóstico | D | Ajuste de la Fig. 2 actual: el LLM aparece como apoyo auxiliar | Pasos ①–⑤ |
+| 4. Evaluación con empresas | Nelson | Sin cambios; se renumera | — |
+| Despliegue (opcional) | E | Solo si cabe en las 13 páginas | Se decide en el bloque E |
+
+**Etapas propuestas para la Figura 2** (agrupan los nodos del grafo; un párrafo del bloque C por etapa):
+- ① **Contexto:** perfil de la empresa y memoria de la conversación (`business_profile`, `retrieval_long_term_memory`).
+- ② **Comprensión de la consulta:** expansión de la consulta (`expand_query`).
+- ③ **Recuperación:** recuperación híbrida vectorial y BM25 con fusión RRF, y reordenamiento (`retrieve`, `normalize`, `rerank`).
+- ④ **Contexto ampliado:** fragmentos padre y tablas vinculadas (`expand_parent_documents`, `complement_linked_tables`).
+- ⑤ **Validación de la evidencia:** juicio de relevancia y bifurcación entre generar la respuesta o devolver un aviso de insuficiencia (`retrieval_relevance_grading`, `evidence_route`).
+- ⑥ **Respuesta y memoria:** generación de la respuesta citada y actualización de la memoria (`generate_answer` / `fallback_answer`, `save_conversation_turn`, `store_long_term_memory`).
+
+### Reglas visuales comunes a todas las figuras
+- **El mismo vocabulario visual:**
+  - un color por tipo de elemento (componente propio, almacenamiento, servicio externo LLM, usuario);
+  - el LLM siempre con la misma forma y color;
+  - línea continua para el flujo principal y discontinua para las alternativas o los casos de respaldo.
+- **Rótulos en español, iguales al glosario (§7).** Sin nombres de archivos, funciones ni nodos del código.
+- **Marcadores numerados en círculos**, en el mismo orden en que el texto los explica.
+- **Leyenda:** «Figura n. Descripción. Fuente: elaboración propia.»
+- **Formato:** SVG, que Word inserta de forma nativa (la ponencia actual ya usa SVG en `media/`). Se exporta además a PNG como respaldo.
+
+### Correspondencia texto-figura
+- El párrafo se abre con su marcador: «En la etapa de recuperación (Figura 2, ③), …».
+- **Comprobación en ambos sentidos** antes de pasar al Word:
+  - cada marcador de la figura tiene su párrafo;
+  - cada paso descrito en el texto está en la figura.
+- **Orden de trabajo:** primero se valida el texto y después se dibuja la figura a partir del texto y del código. Así se evita rehacer la figura.
