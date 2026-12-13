@@ -58,7 +58,7 @@
    - **Implicación:** el diseño no mide interacciones entre técnicas. La ganancia del sistema integrado se reporta en la evaluación B1/B2 y no en la Tabla 2. Dentro de la recuperación, R1–R3 sí son acumulativas.
 7. **Error del libro:** el texto de la Etapa 2 remite a la «Tabla 6», pero la tabla es la 7.
 
-## 3. Figura 2 (especificación; se dibuja tras validar el texto)
+## 3. Figura 2 (dibujada con `figuras/fig2_agente_consulta.py`, 2026-12-13)
 
 Estilo de la Figura 1: iconos, colores por tipo y formato en las etiquetas cuando aplique.
 - **① Contexto:** usuario → caja con icono de usuario y memoria. Subtítulo: «perfil de la empresa + 3 memorias similares».

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" font-family="Arial, Liberation Sans, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A5568"/></marker></defs>
+<rect width="1200" height="410" fill="#FFFFFF"/>
+<rect x="215" y="18" width="290" height="114" rx="12" fill="#F3F7FF" stroke="#C9DAF8" stroke-width="1.2"/>
+<circle cx="219" cy="22" r="13" fill="#1D4ED8"/>
+<text x="219" y="27" font-size="14" font-weight="bold" fill="#FFF" text-anchor="middle">1</text>
+<rect x="530" y="18" width="255" height="114" rx="12" fill="#F3F7FF" stroke="#C9DAF8" stroke-width="1.2"/>
+<circle cx="534" cy="22" r="13" fill="#1D4ED8"/>
+<text x="534" y="27" font-size="14" font-weight="bold" fill="#FFF" text-anchor="middle">2</text>
+<rect x="810" y="18" width="375" height="114" rx="12" fill="#F3F7FF" stroke="#C9DAF8" stroke-width="1.2"/>
+<circle cx="814" cy="22" r="13" fill="#1D4ED8"/>
+<text x="814" y="27" font-size="14" font-weight="bold" fill="#FFF" text-anchor="middle">3</text>
+<rect x="22" y="33" width="170" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="20" y="30" width="170" height="90" rx="9" fill="#EEF0F3" stroke="#5A6270" stroke-width="1.7"/>
+<g transform="translate(32,60.0) scale(1.2500)" fill="none" stroke="#5A6270" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></g>
+<text x="72" y="71.0" font-size="15.5" font-weight="bold" fill="#1A202C">Pregunta</text>
+<text x="72" y="90.0" font-size="12.5" fill="#2D3748">del usuario</text>
+<rect x="227" y="33" width="270" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="225" y="30" width="270" height="90" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
+<g transform="translate(237,60.0) scale(1.2500)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></g>
+<text x="277" y="62.5" font-size="15.5" font-weight="bold" fill="#1A202C">Contexto</text>
+<text x="277" y="81.5" font-size="12.5" fill="#2D3748">perfil de la empresa +</text>
+<text x="277" y="98.5" font-size="12.5" fill="#2D3748">3 memorias similares</text>
+<rect x="449" y="21" width="38" height="18" rx="9" fill="#F1E8FB" stroke="#6B46C1" stroke-width="1.3"/>
+<text x="468" y="34" font-size="10.5" font-weight="bold" fill="#6B46C1" text-anchor="middle">LLM</text>
+<rect x="542" y="33" width="235" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="540" y="30" width="235" height="90" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
+<g transform="translate(552,60.0) scale(1.2500)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></g>
+<text x="592" y="61.5" font-size="15.5" font-weight="bold" fill="#1A202C">Expansión de</text>
+<text x="592" y="80.5" font-size="15.5" font-weight="bold" fill="#1A202C">la consulta</text>
+<text x="592" y="99.5" font-size="12.5" fill="#2D3748">términos normativos</text>
+<rect x="729" y="21" width="38" height="18" rx="9" fill="#F1E8FB" stroke="#6B46C1" stroke-width="1.3"/>
+<text x="748" y="34" font-size="10.5" font-weight="bold" fill="#6B46C1" text-anchor="middle">LLM</text>
+<rect x="822" y="33" width="355" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="820" y="30" width="355" height="90" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
+<g transform="translate(832,60.0) scale(1.2500)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></g>
+<text x="872" y="62.5" font-size="15.5" font-weight="bold" fill="#1A202C">Recuperación híbrida</text>
+<text x="872" y="81.5" font-size="12.5" fill="#2D3748">vectorial + BM25 → RRF → reordenamiento</text>
+<text x="872" y="98.5" font-size="12.5" fill="#2D3748">60 + 60 → 16 → 8 fragmentos</text>
+<path d="M190,75 L225,75" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<path d="M495,75 L540,75" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<path d="M775,75 L820,75" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<rect x="15" y="203" width="225" height="114" rx="12" fill="#F3F7FF" stroke="#C9DAF8" stroke-width="1.2"/>
+<circle cx="19" cy="207" r="13" fill="#1D4ED8"/>
+<text x="19" y="212" font-size="14" font-weight="bold" fill="#FFF" text-anchor="middle">4</text>
+<rect x="265" y="203" width="420" height="114" rx="12" fill="#F3F7FF" stroke="#C9DAF8" stroke-width="1.2"/>
+<circle cx="269" cy="207" r="13" fill="#1D4ED8"/>
+<text x="269" y="212" font-size="14" font-weight="bold" fill="#FFF" text-anchor="middle">5</text>
+<rect x="705" y="172" width="480" height="188" rx="12" fill="#F3F7FF" stroke="#C9DAF8" stroke-width="1.2"/>
+<circle cx="709" cy="176" r="13" fill="#1D4ED8"/>
+<text x="709" y="181" font-size="14" font-weight="bold" fill="#FFF" text-anchor="middle">6</text>
+<path d="M997,120 L997,150" fill="none" stroke="#4A5568" stroke-width="1.7"/>
+<path d="M997,150 L127,150 L127,215" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<rect x="27" y="218" width="205" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="25" y="215" width="205" height="90" rx="9" fill="#FFF1D6" stroke="#B7791F" stroke-width="1.7"/>
+<g transform="translate(37,245.0) scale(1.2500)" fill="none" stroke="#B7791F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5M2 17l10 5 10-5"/></g>
+<text x="77" y="246.5" font-size="15.5" font-weight="bold" fill="#1A202C">Fragmentos</text>
+<text x="77" y="265.5" font-size="15.5" font-weight="bold" fill="#1A202C">padre</text>
+<text x="77" y="284.5" font-size="12.5" fill="#2D3748">artículo o sección</text>
+<rect x="277" y="218" width="245" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="275" y="215" width="245" height="90" rx="9" fill="#E3F0FB" stroke="#2B6CB0" stroke-width="1.7"/>
+<g transform="translate(287,245.0) scale(1.2500)" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5z"/></g>
+<text x="327" y="247.5" font-size="15.5" font-weight="bold" fill="#1A202C">Juicio de relevancia</text>
+<text x="327" y="266.5" font-size="12.5" fill="#2D3748">descarta no relevantes;</text>
+<text x="327" y="283.5" font-size="12.5" fill="#2D3748">añade tablas vinculadas</text>
+<rect x="474" y="206" width="38" height="18" rx="9" fill="#F1E8FB" stroke="#6B46C1" stroke-width="1.3"/>
+<text x="493" y="219" font-size="10.5" font-weight="bold" fill="#6B46C1" text-anchor="middle">LLM</text>
+<path d="M610,212 L672,260 L610,308 L548,260 z" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.7"/>
+<text x="610" y="257" font-size="13" font-weight="bold" fill="#1A202C" text-anchor="middle">¿Queda</text>
+<text x="610" y="274" font-size="13" font-weight="bold" fill="#1A202C" text-anchor="middle">evidencia?</text>
+<path d="M230,260 L275,260" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<path d="M520,260 L548,260" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<rect x="737" y="183" width="215" height="70" rx="9" fill="#000" opacity="0.07"/>
+<rect x="735" y="180" width="215" height="70" rx="9" fill="#E6F6EC" stroke="#2F855A" stroke-width="1.7"/>
+<g transform="translate(747,200.0) scale(1.2500)" fill="none" stroke="#2F855A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></g>
+<text x="787" y="211.0" font-size="15.5" font-weight="bold" fill="#1A202C">Respuesta citada</text>
+<text x="787" y="230.0" font-size="12.5" fill="#2D3748">cada afirmación con [n]</text>
+<rect x="904" y="171" width="38" height="18" rx="9" fill="#F1E8FB" stroke="#6B46C1" stroke-width="1.3"/>
+<text x="923" y="184" font-size="10.5" font-weight="bold" fill="#6B46C1" text-anchor="middle">LLM</text>
+<rect x="737" y="275" width="215" height="70" rx="9" fill="#000" opacity="0.07"/>
+<rect x="735" y="272" width="215" height="70" rx="9" fill="#FFF3EC" stroke="#C05621" stroke-width="1.7" stroke-dasharray="7 4"/>
+<g transform="translate(747,292.0) scale(1.2500)" fill="none" stroke="#C05621" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></g>
+<text x="787" y="293.5" font-size="15.5" font-weight="bold" fill="#1A202C">Aviso de</text>
+<text x="787" y="312.5" font-size="15.5" font-weight="bold" fill="#1A202C">insuficiencia</text>
+<text x="787" y="331.5" font-size="12.5" fill="#2D3748">explica el motivo</text>
+<rect x="904" y="263" width="38" height="18" rx="9" fill="#F1E8FB" stroke="#6B46C1" stroke-width="1.3"/>
+<text x="923" y="276" font-size="10.5" font-weight="bold" fill="#6B46C1" text-anchor="middle">LLM</text>
+<path d="M672,260 L705,260" fill="none" stroke="#4A5568" stroke-width="1.7"/>
+<path d="M705,260 L705,215 L735,215" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<path d="M705,260 L705,307 L735,307" fill="none" stroke="#C05621" stroke-dasharray="6 4" stroke-width="1.7" marker-end="url(#ah)"/>
+<text x="708" y="205" font-size="12.5" font-weight="bold" fill="#2F855A">Sí</text>
+<text x="708" y="328" font-size="12.5" font-weight="bold" fill="#C05621">No</text>
+<rect x="987" y="218" width="190" height="90" rx="9" fill="#000" opacity="0.07"/>
+<rect x="985" y="215" width="190" height="90" rx="9" fill="#FFF1D6" stroke="#B7791F" stroke-width="1.7"/>
+<g transform="translate(997,245.0) scale(1.2500)" fill="none" stroke="#B7791F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g>
+<text x="1037" y="246.5" font-size="15.5" font-weight="bold" fill="#1A202C">Memoria</text>
+<text x="1037" y="265.5" font-size="15.5" font-weight="bold" fill="#1A202C">conversacional</text>
+<text x="1037" y="284.5" font-size="12.5" fill="#2D3748">turno guardado</text>
+<path d="M950,215 L967,215 L967,307 L950,307" fill="none" stroke="#4A5568" stroke-width="1.7"/>
+<path d="M967,260 L985,260" fill="none" stroke="#4A5568" stroke-width="1.7" marker-end="url(#ah)"/>
+<rect x="20" y="378" width="38" height="18" rx="9" fill="#F1E8FB" stroke="#6B46C1" stroke-width="1.3"/>
+<text x="39" y="391" font-size="10.5" font-weight="bold" fill="#6B46C1" text-anchor="middle">LLM</text>
+<text x="66" y="391" font-size="12.5" fill="#2D3748">paso que usa el modelo de lenguaje</text>
+<rect x="330" y="379" width="34" height="16" rx="4" fill="#FFF1D6" stroke="#B7791F" stroke-width="1.3"/>
+<text x="372" y="391" font-size="12.5" fill="#2D3748">lee o guarda datos almacenados</text>
+<path d="M590,387 L630,387" stroke="#C05621" stroke-dasharray="6 4" stroke-width="1.7"/>
+<text x="638" y="391" font-size="12.5" fill="#2D3748">rama sin evidencia: no se responde la pregunta</text>
+</svg>
