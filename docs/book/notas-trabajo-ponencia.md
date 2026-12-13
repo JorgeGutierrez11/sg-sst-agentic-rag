@@ -207,3 +207,4 @@ Detalle en `secciones/00-preparacion.md` §6.
    b. En `b57c354`, ¿por qué se recortó a 1,0 la AF mayor que 1? ¿De dónde salen el 0,8220 de Self-Refine y los nuevos valores de R1?
    c. ¿Qué es `conjunto_b_optim.json` y por qué B1 y B2 no lo usan?
    d. Una AF mayor que 1 sugiere un problema de etiquetas en la calibración. ¿Se puede volver a ejecutar ARES con las etiquetas `[[Yes]]/[[No]]`?
+- **2026-12-13:** bloque D: brief y borrador v1 en `secciones/D-modulo-diagnostico.md`. El resumen ejecutivo existe, pero no prioriza las brechas: desviación parcial frente a la EISI, declarada.
