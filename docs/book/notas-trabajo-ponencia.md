@@ -212,3 +212,20 @@ Detalle en `secciones/00-preparacion.md` §6.
 - **2026-12-13:** bloque E: brief y borrador v1 en `secciones/E-integracion-despliegue.md`. Sin figura nueva. Corrige la comunicación navegador → frontend → API.
 - **2026-12-13:** Figura 4 de despliegue (`figuras/fig4-despliegue.svg`) a petición de Jorge. Corrige en el libro, Figura 11, «tipos y lint» (solo en el frontend). El despliegue continuo está pendiente de implementar (según Jorge, pronto). Mientras no exista, la ponencia no dice cómo se actualiza el servidor. **Recordatorio:** al implementarlo, añadir «automático» al bloque E y a la Figura 4.
 - **2026-12-13:** paso 4 del bloque A completado. Se insertó la sección «Fundamentos y trabajos relacionados» (4 párrafos) y las referencias [15]–[21], y se añadió un comentario de reunión en el párrafo 2 de la Introducción. Numeración en `secciones/referencias-numeracion.md`. El documento validado tiene 10 páginas.
+
+## Solapamientos con las secciones de Nelson (2026-12-13)
+
+Cada punto está como comentario «[Reunión – Nelson]» en el Word, anclado al párrafo afectado.
+
+| # | Riesgo | Dónde | Qué hay que acordar |
+|---|---|---|---|
+| S1 | Dos versiones divergentes: el archivo local con los cambios de Jorge y la copia de OneDrive | Título | No editar en OneDrive hasta la reunión, o combinar con Word › Comparar › Combinar |
+| S2 | Extensión: los bloques nuevos amplían el documento | Título | Reducción por consenso si supera 12–13 páginas (D-02) |
+| S3 | Secciones compartidas sin dueño: Resumen, Abstract, Introducción, Conclusiones | Resumen | Quién las ajusta; terminología D-01 |
+| S4 | Términos de RAG incorrectos | Palabras clave y *keywords* | Corregir |
+| S5 | ARES sin explicar; conjuntos B1/B2; posible traslado de la sección | «Diseño de la evaluación automatizada» | Puntos 3 y 5 |
+| S6 | Procedencia de las cifras (8 normas, valores editados) e intervalos de confianza | Tabla 2 y Tabla 4 | Punto 7; la Tabla 2 no se sustituye hasta aclararlo |
+| S7 | «Agente 1/Agente 2» (~20 veces) frente a D-01 | Evaluación del sistema (Resultados) | Lo cambia Nelson o se acuerda |
+| S8 | Renumeración de figuras: la de encuestas pasa de 3 a 5 | Figura 3 | Actualizar la leyenda y la mención en el texto |
+| S9 | Renumeración IEEE de referencias: cambia citas en todas las secciones | Referencia [15] | Hacerla una sola vez, al cierre |
+| S10 | Conclusiones: terminología, error de RAG y pregunta de investigación | Conclusiones | Puntos 1 y 7 |
