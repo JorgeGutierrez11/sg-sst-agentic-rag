@@ -108,6 +108,10 @@ Registro vivo de decisiones, hechos verificados y pendientes. Las entradas más 
 - El componente de consulta es un flujo lineal en LangGraph con una sola bifurcación (comprueba si quedan documentos).
 - El diagnóstico es un motor de reglas; el LLM solo interpreta respuestas abiertas como sí/no y redacta las brechas. No usa RAG.
 
+## Regla de fuentes al pasar al Word
+
+En el paso 4 de cada bloque, Claude debe recordarle a Jorge revisar cada fuente y qué verificar en ella, según `secciones/verificacion-fuentes.md`.
+
 ## Regla fija de redacción
 
 `secciones/00-guia-redaccion.md`: todo borrador se revisa contra su lista de control (§8) antes de pasar al Word.
@@ -124,7 +128,8 @@ Detalle en `secciones/00-preparacion.md` §6.
 
 1. **Pregunta de investigación:** no aparece en la ponencia. Propuesta: plantearla en la Introducción, en la frase del aporte, y responderla en las Conclusiones con dos o tres cifras clave. Depende de que se cierren las cifras ARES (punto 2).
 2. **Introducción:** con la nueva sección de fundamentos, el párrafo que cita a Tran [4] y Lewis [5] queda repetido.
-3. **Libro:** faltan Videsjorden et al. en la lista de referencias y la fecha y los autores de Pabón Trujillo et al. están mal (ver `secciones/A-fundamentos.md` §4).
+3. **Orden de la Metodología:** mover «Diseño de la evaluación automatizada» después de «Integración y despliegue» (patrón LOD: la validación va después de la arquitectura).
+4. **Libro:** faltan Videsjorden et al. en la lista de referencias y la fecha y los autores de Pabón Trujillo et al. están mal (ver `secciones/A-fundamentos.md` §4).
 
 ## Puntos por aclarar, uno a uno
 
@@ -155,3 +160,4 @@ Detalle en `secciones/00-preparacion.md` §6.
 - **2026-12-13:** Jorge explicó por qué no se usó RAG en el diagnóstico; queda en la §4.7 del brief del bloque D.
 - **2026-12-13:** D-06: los fundamentos van como sección propia antes de la Metodología (patrón de la §3 de LOD). Bloque A: brief y borrador v1 (326 palabras) en `secciones/A-fundamentos.md`. Hay discrepancias de referencias del libro (Videsjorden, Pabón) que corregir.
 - **2026-12-13:** verificado: la pregunta de investigación no aparece en la ponencia; solo en el libro (planteamiento y respuesta en «Evaluación y respuesta a la pregunta de investigación»). La respuesta del libro aún dice «agente de diagnóstico» y no da cifras.
+- **2026-12-13:** bloque A v2 validado por Jorge. Se creó la lista de verificación de fuentes. Bloque B: brief y borrador v1 en `secciones/B-arquitectura.md`. Hallazgos: el código tiene 4 catálogos (la ponencia dice 3); las conversaciones y los diagnósticos viven en memoria y no persisten entre reinicios.
