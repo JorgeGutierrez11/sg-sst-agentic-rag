@@ -51,7 +51,7 @@
 1. **Ventaja de la técnica elegida sobre la segunda:** 4,4 puntos en comprensión, 0,9 en recuperación, 0,2 en contexto y 1,0 en validación. En tres dimensiones la diferencia es pequeña. La justificación debe apoyarse también en el comportamiento de cada técnica, como hace el libro.
 2. **AF = 1 en 10 de las 12 configuraciones:** la fidelidad no discrimina entre técnicas.
 3. **Las candidatas de recuperación son acumulativas** (R1 ⊂ R2 ⊂ R3), no tres técnicas independientes.
-4. **[P] Corpus de los experimentos:** según el historial git, los experimentos de técnicas (agosto–septiembre) usaron el corpus de 8 normas, anterior a la ampliación a 12. Hay que confirmarlo y decidir cómo declararlo (auditoría H-02).
+4. **Corpus de los experimentos (resuelto 2026-12-13):** Jorge confirma que las pruebas se hicieron con el corpus ampliado. Git lo respalda: las cifras de las Tablas 7–10 entraron en el commit `b57c354` «ARES PREDICTION» (rama ARES, 2026-10-25), un día después de añadir las normas nuevas (`f29b22f`, 2026-10-24); las versiones de septiembre de `Tecnicas Elegidas.md` tenían otros valores. Falta la trazabilidad: ese commit trae solo los `.md` de resultados, no los TSV de consultas y respuestas. Nelson los subirá. **No se declara limitación de corpus.**
 5. **[P] Intervalos de confianza:** las tablas del libro dan solo estimaciones puntuales, aunque la EISI pide intervalos. Ligado al punto 2 del checklist (ARES, Nelson).
 6. **[P] ¿Etapas acumulativas o aisladas?** El libro dice que la comprensión se probó «sobre el sistema RAG base»; las demás etapas no lo aclaran (checklist, punto 5).
 7. **Error del libro:** el texto de la Etapa 2 remite a la «Tabla 6», pero la tabla es la 7.
@@ -95,7 +95,7 @@ Estilo de la Figura 1: iconos, colores por tipo y formato en las etiquetas cuand
 >
 > La ventaja de la técnica seleccionada sobre la segunda fue de 4,4 puntos en comprensión de la consulta, 0,9 en recuperación, 0,2 en contexto conversacional y 1,0 en validación. Como en las tres últimas dimensiones la diferencia es reducida, la elección consideró también el comportamiento de cada alternativa. El historial completo crece con cada turno y puede superar la ventana de contexto del modelo. La memoria por resúmenes puede omitir datos que el usuario declaró antes. Self-Refine corrige la respuesta después de generarla, sin filtrar la evidencia. La compuerta de contexto suficiente decide sobre el conjunto de fragmentos sin evaluar cada uno. En recuperación, las candidatas fueron configuraciones acumulativas, de modo que la mejora de R3 se atribuye a la incorporación del fragmento padre. La fidelidad alcanzó el valor máximo en 10 de las 12 configuraciones, por lo que no discriminó entre técnicas.
 >
-> [P: declaración sobre el corpus de los experimentos y los intervalos de confianza, según lo que se decida.]
+> [P: declaración sobre los intervalos de confianza, según lo que se decida con Nelson.]
 
 **Medición (script):** C-método 641 palabras, frase máxima de 33; C-resultados 170 palabras, frase máxima de 29. Total ≈ 811 palabras más la tabla (presupuesto: 1 100).
 
