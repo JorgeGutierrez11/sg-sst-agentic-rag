@@ -108,9 +108,13 @@ Registro vivo de decisiones, hechos verificados y pendientes. Las entradas más 
 - El componente de consulta es un flujo lineal en LangGraph con una sola bifurcación (comprueba si quedan documentos).
 - El diagnóstico es un motor de reglas; el LLM solo interpreta respuestas abiertas como sí/no y redacta las brechas. No usa RAG.
 
-## Decisiones abiertas del paso 0
+## Decisiones del paso 0 (cerradas el 2026-12-13)
 
-Ver `secciones/00-preparacion.md` §6: D-02 (extensión), D-03 (figuras), D-04 (presupuesto de palabras).
+Detalle en `secciones/00-preparacion.md` §6.
+- D-02: de 12 a 13 páginas como máximo; si se superan, comentarios de reducción en las secciones y consenso en la reunión.
+- D-03: figuras en SVG, basadas en la arquitectura implementada y en las figuras existentes.
+- D-04: el presupuesto de palabras es una guía.
+- D-05: las referencias nuevas, lo más recientes posible.
 
 ## Puntos por aclarar, uno a uno
 
@@ -135,3 +139,4 @@ Ver `secciones/00-preparacion.md` §6: D-02 (extensión), D-03 (figuras), D-04 (
 - **2026-12-12:** diagnóstico completo entregado en `auditoria/`.
 - **2026-12-13:** se resolvió el acceso (punto 1) y se acordaron la citación IEEE y el control de cambios.
 - **2026-12-13:** el punto 2 (datos y resultados ARES) queda abierto para más adelante; no se da por válido. Se continúa con el punto 3.
+- **2026-12-13:** paso 0 cerrado (D-02 a D-05). Siguiente: bloque A (fundamentos).

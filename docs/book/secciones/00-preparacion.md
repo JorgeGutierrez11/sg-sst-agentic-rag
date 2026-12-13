@@ -1,6 +1,6 @@
 # Paso 0 — Preparación
 
-**Estado:** en curso. Pendiente de la decisión D-02 (extensión).
+**Estado:** cerrado el 2026-12-13. D-02, D-03 y D-04 resueltas (§6).
 
 ## 1. Extensión actual [V]
 
@@ -32,7 +32,7 @@ La ponencia vigente ocupa 10 páginas en PDF y tiene unas 3 200 palabras de cuer
   - el bloque A debe ser **breve y funcional**;
   - la evaluación de Nelson debe **reducirse** (se le avisa con un comentario).
 
-## 2. Presupuesto de palabras propuesto (sujeto a D-02)
+## 2. Presupuesto de palabras (aprobado, D-04)
 
 Supuesto: cuerpo de unas 4 200 palabras, es decir, de 12 a 13 páginas con el formato actual.
 
@@ -103,7 +103,7 @@ Total para Jorge: unas **2 900 palabras**; hoy son unas 795.
 | Fig. 2: flujo del diagnóstico | Existe; es correcta y le falta el LLM en la redacción de brechas | Ajustar (bloque D) |
 | Fig. 3: encuestas | Nelson | — |
 
-Herramienta y responsable: **pendiente (D-03)**.
+Herramienta: **SVG**, dibujado a partir de la arquitectura implementada (código) y de las figuras existentes (D-03).
 
 ## 5. Regla de citación IEEE
 
@@ -116,6 +116,7 @@ Herramienta y responsable: **pendiente (D-03)**.
 
 | ID | Pregunta | Estado |
 |---|---|---|
-| D-02 | Extensión máxima (páginas o palabras) de la ponencia | **Abierta** |
-| D-03 | Herramienta y responsable de las figuras | Abierta |
-| D-04 | Aprobar el presupuesto de palabras (§2) | Depende de D-02 |
+| D-02 | Extensión máxima de la ponencia | **Cerrada:** de 12 a 13 páginas como máximo. Si el borrador las supera, se dejan comentarios en las secciones que deben reducirse y se acuerda en la reunión con los compañeros. |
+| D-03 | Herramienta de las figuras | **Cerrada:** SVG, basado en la arquitectura implementada y en las figuras existentes. |
+| D-04 | Presupuesto de palabras (§2) | **Cerrada:** se adopta como guía, no como límite rígido; el exceso se resuelve con comentarios de reducción (D-02). |
+| D-05 | Antigüedad de las referencias nuevas | **Cerrada:** se buscan las más recientes posibles al llegar a cada bloque. |
