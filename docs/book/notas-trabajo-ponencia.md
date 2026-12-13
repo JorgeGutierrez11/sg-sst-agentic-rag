@@ -130,6 +130,9 @@ Detalle en `secciones/00-preparacion.md` §6.
 2. **Introducción:** con la nueva sección de fundamentos, el párrafo que cita a Tran [4] y Lewis [5] queda repetido.
 3. **Orden de la Metodología:** mover «Diseño de la evaluación automatizada» después de «Integración y despliegue» (patrón LOD: la validación va después de la arquitectura). **Revisado 2026-12-13:** el agente de consulta remite a esa sección (conjunto de pruebas y ARES). Si se mueve, la remisión queda hacia adelante; hay que decidirlo junto con el punto 5.
 4. **Libro:** faltan Videsjorden et al. en la lista de referencias y la fecha y los autores de Pabón Trujillo et al. están mal (ver `secciones/A-fundamentos.md` §4).
+5. **ARES sin explicar para un lector externo:** ver la sección «explicación de ARES» más abajo.
+6. **Intervalos de confianza:** existen en las salidas de ARES pero no se reportan; se solapan entre técnicas. Ver la sección «intervalos de confianza».
+7. **Corpus y procedencia de las cifras ARES (prioritario):** las corridas subidas usan 8 normas y `b57c354` editó los resultados sin una nueva corrida. Ver la sección «procedencia de las cifras», preguntas a–d. Bloquea la Tabla 2 de la ponencia, la Tabla 4 y la respuesta a la pregunta de investigación.
 
 ## Puntos por aclarar, uno a uno
 
@@ -164,7 +167,7 @@ Detalle en `secciones/00-preparacion.md` §6.
 - **2026-12-13:** el catálogo agropecuario existe, pero la API nunca lo selecciona (`api/service.py:536`); no se menciona, y «tres catálogos» es correcto. Plan de figuras y regla de correspondencia texto-figura en la guía §9.
 - **2026-12-13:** bloque B validado. Figura 1 (arquitectura, 4 capas A–D) dibujada en SVG con PNG de respaldo, en `figuras/`. El texto se alineó con los marcadores (429 palabras).
 - **2026-12-13:** bloque C: brief y borrador v1 en `secciones/C-agente-consulta.md` (método más resultados). Hay pendientes de declaración: corpus de 8 normas en los experimentos, intervalos de confianza y etapas acumulativas.
-- **2026-12-13:** corpus de los experimentos del agente de consulta: Jorge confirma que se usaron las normas actualizadas. Lo respaldan los commits `b57c354` (2026-10-25, cifras del libro) y `f29b22f` (2026-10-24, normas nuevas). Esto corrige la sospecha H-02 de la auditoría para las Tablas 7–10. **Pendiente para Nelson:** subir los TSV de consultas, contextos y respuestas de esas corridas, para que haya trazabilidad.
+- ~~**2026-12-13:** corpus de los experimentos del agente de consulta: Jorge confirma que se usaron las normas actualizadas. Lo respaldan los commits `b57c354` (2026-10-25, cifras del libro) y `f29b22f` (2026-10-24, normas nuevas). Esto corrige la sospecha H-02 de la auditoría para las Tablas 7–10. **Pendiente para Nelson:** subir los TSV de consultas, contextos y respuestas de esas corridas, para que haya trazabilidad.~~ **SUPERADO:** ver «CORRECCIÓN» y el punto 7 de la reunión.
 - **2026-12-13:** diseño experimental del agente de consulta, según Jorge: cada candidata se evaluó por separado sobre el RAG base y después se evaluó el sistema integrado. El libro solo lo explicita en la Etapa 2. **Comentario para la reunión:** añadir en el libro, Etapas 3–5, la frase «sobre el sistema RAG base».
 
 ### Comentario para la reunión: intervalos de confianza de ARES (2026-12-13)
