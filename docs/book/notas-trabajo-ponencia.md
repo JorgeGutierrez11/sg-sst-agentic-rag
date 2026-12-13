@@ -244,3 +244,12 @@ Cada punto está como comentario «[Reunión – Nelson]» en el Word, anclado a
   - La negrita en «depende del juicio del modelo» no se mantuvo, porque la guía (§5) prohíbe la negrita dentro de la prosa.
   - «Res. 0312» se unificó en los bloques A, B y D.
 - **2026-12-13:** paso 4 del bloque D completado. La sección pasa a llamarse «Módulo de diagnóstico de cumplimiento»; se insertaron 7 párrafos, la Figura 3 y la referencia [32]. Las figuras quedan numeradas 1–3 sin duplicados. El documento tiene 12 páginas.
+- **2026-12-13 — Para el LIBRO (no para la ponencia):**
+  - La desviación del objetivo específico 3 debe explicarse en el libro: el plan pedía un agente de diagnóstico con RAG, y se implementó un módulo determinista asistido por un LLM.
+  - La ponencia no menciona los objetivos, así que ahí no se habla del «tercer objetivo» ni de que «inicialmente era un agente». En la ponencia solo se justifica, como decisión de diseño, por qué es un módulo y no un sistema agéntico.
+- **2026-12-13:** el último párrafo del bloque D se cambió a la v2 (decisión de diseño, sin el objetivo 3).
+- **2026-12-13:** paso 4 del bloque E completado.
+  - Se insertaron 3 párrafos y la Figura 4; el texto antiguo se eliminó del todo.
+  - En Resultados («Integración del sistema y aplicabilidad de requisitos») se cambió, como cambio controlado por ser subsección compartida, «agente conversacional» por «agente de consulta normativa». Se añadió un comentario con la reducción opcional.
+  - **Bloques A–E aplicados en el Word.** El documento tiene 12 páginas, con figuras 1–4 más la de encuestas, que sigue numerada 3 (comentada para Nelson).
+  - **Recordatorio:** añadir «automático» al bloque E y a la Figura 4 cuando el despliegue continuo exista en main.
