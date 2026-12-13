@@ -166,3 +166,17 @@ Detalle en `secciones/00-preparacion.md` §6.
 - **2026-12-13:** bloque C: brief y borrador v1 en `secciones/C-agente-consulta.md` (método más resultados). Hay pendientes de declaración: corpus de 8 normas en los experimentos, intervalos de confianza y etapas acumulativas.
 - **2026-12-13:** corpus de los experimentos del agente de consulta: Jorge confirma que se usaron las normas actualizadas. Lo respaldan los commits `b57c354` (2026-10-25, cifras del libro) y `f29b22f` (2026-10-24, normas nuevas). Esto corrige la sospecha H-02 de la auditoría para las Tablas 7–10. **Pendiente para Nelson:** subir los TSV de consultas, contextos y respuestas de esas corridas, para que haya trazabilidad.
 - **2026-12-13:** diseño experimental del agente de consulta, según Jorge: cada candidata se evaluó por separado sobre el RAG base y después se evaluó el sistema integrado. El libro solo lo explicita en la Etapa 2. **Comentario para la reunión:** añadir en el libro, Etapas 3–5, la frase «sobre el sistema RAG base».
+
+### Comentario para la reunión: intervalos de confianza de ARES (2026-12-13)
+
+**Hallazgo:** los IC del 95 % sí existen en los `.md` de la rama ARES, como líneas `ARES Confidence Interval`, pero el libro y la ponencia solo reportan la predicción puntual. En las cuatro dimensiones, el IC de la técnica ganadora se solapa con el de la segunda. En validación, Sufficient-Context Gate tiene mayor CR (0,8825) que la ganadora (0,8550).
+**Anomalías:**
+- Self-Refine AF = `0.8220` con IC `[0.801, 0.8921]`: cuatro decimales, a diferencia del resto, e intervalo asimétrico; parece editado a mano.
+- Advertencias `Mean of empty slice` en `ppi.py`.
+- Etiquetas `1/0` en lugar de `[[Yes]]/[[No]]`.
+
+**Preguntas para Nelson:**
+1. ¿Podemos reportar el IC del 95 % que ARES ya calcula junto a cada predicción de la Tabla 2 de la ponencia, tal como exige la EISI?
+2. Como los IC de la ganadora y la segunda se solapan en las cuatro dimensiones, ¿estás de acuerdo en presentar la elección como «mayor promedio más criterio de comportamiento», y no como diferencia estadísticamente significativa?
+3. ¿De dónde sale el AF = 0,8220 de Self-Refine, con su IC `[0.801, 0.8921]`? ¿Lo produjo ARES o se ajustó a mano?
+4. ¿Las advertencias `Mean of empty slice` y de formato de etiquetas `1/0` afectan las predicciones, o son inocuas?
