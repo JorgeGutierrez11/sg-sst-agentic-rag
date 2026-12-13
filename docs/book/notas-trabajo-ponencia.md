@@ -209,3 +209,4 @@ Detalle en `secciones/00-preparacion.md` §6.
    d. Una AF mayor que 1 sugiere un problema de etiquetas en la calibración. ¿Se puede volver a ejecutar ARES con las etiquetas `[[Yes]]/[[No]]`?
 - **2026-12-13:** bloque D: brief y borrador v1 en `secciones/D-modulo-diagnostico.md`. El resumen ejecutivo existe, pero no prioriza las brechas: desviación parcial frente a la EISI, declarada.
 - **2026-12-13:** bloque D validado por Jorge; Figura 3 dibujada (`figuras/fig3-modulo-diagnostico.svg`).
+- **2026-12-13:** bloque E: brief y borrador v1 en `secciones/E-integracion-despliegue.md`. Sin figura nueva. Corrige la comunicación navegador → frontend → API.
