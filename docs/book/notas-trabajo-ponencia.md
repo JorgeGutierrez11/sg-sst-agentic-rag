@@ -148,3 +148,4 @@ Detalle en `secciones/00-preparacion.md` §6.
 - **2026-12-13:** analizada a fondo la ponencia de referencia (LOD); se fijó la guía de redacción (estructura, frases, citas, antirredundancia, antivoz de IA, glosario).
 - **2026-12-13:** Jorge explicó por qué no se usó RAG en el diagnóstico; queda en la §4.7 del brief del bloque D.
 - **2026-12-13:** D-06: los fundamentos van como sección propia antes de la Metodología (patrón de la §3 de LOD). Bloque A: brief y borrador v1 (326 palabras) en `secciones/A-fundamentos.md`. Hay discrepancias de referencias del libro (Videsjorden, Pabón) que corregir.
+- **2026-12-13:** verificado: la pregunta de investigación no aparece en la ponencia; solo en el libro (planteamiento y respuesta en «Evaluación y respuesta a la pregunta de investigación»). La respuesta del libro aún dice «agente de diagnóstico» y no da cifras.
