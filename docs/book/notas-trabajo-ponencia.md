@@ -253,3 +253,18 @@ Cada punto está como comentario «[Reunión – Nelson]» en el Word, anclado a
   - En Resultados («Integración del sistema y aplicabilidad de requisitos») se cambió, como cambio controlado por ser subsección compartida, «agente conversacional» por «agente de consulta normativa». Se añadió un comentario con la reducción opcional.
   - **Bloques A–E aplicados en el Word.** El documento tiene 12 páginas, con figuras 1–4 más la de encuestas, que sigue numerada 3 (comentada para Nelson).
   - **Recordatorio:** añadir «automático» al bloque E y a la Figura 4 cuando el despliegue continuo exista en main.
+- **2026-12-13 — Paso 5, verificación del documento completo** (bloques A–E, 2 507 palabras nuestras):
+  - **Sin cambios necesarios:**
+    - ninguna expresión de la §5;
+    - las 5 remisiones apuntan a títulos existentes;
+    - las figuras 1–4 se anuncian antes de su leyenda;
+    - el documento sigue en 12 páginas.
+  - **Corregido:**
+    - **C:** la frase de 40 palabras se dividió, y el primer párrafo se separó en dos (agente y diseño experimental). Se corrigió además «para cada etapa» por «cuatro dimensiones», porque solo se compararon cuatro de las seis etapas.
+    - **D:** el paso ⑤, que tenía 8 frases, se dividió en puntaje e informe.
+    - **C ⑤:** la frase de la bifurcación se fusionó (7 → 6 frases).
+    - **A:** dos frases fusionadas y acortadas.
+    - **Siglas desarrolladas:** API (B), CIIU (C) y VPS (E, que la Figura 4 usa).
+    - **B:** se quitó el papel del LLM, repetido en A y D (prueba de borrado).
+    - **E:** se eliminó la repetición «servidor… servidor».
+  - **Comentado para Nelson:** términos y siglas fuera del glosario en sus secciones y en las compartidas («dos agentes», «agente de diagnóstico», «Resolución 0312 de 2019» repetida, ARES y SST sin desarrollar).
